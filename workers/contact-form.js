@@ -21,7 +21,7 @@ export default {
     try { body = await request.json(); }
     catch { return jsonError('Invalid request', 400); }
 
-    const { name, email, organisation, topic, message, turnstileToken, attachment } = body;
+    const { name, email, organisation, topic, message, turnstileToken, attachment, photoAttachment } = body;
     if (!name || !email || !topic || !message) return jsonError('Missing required fields', 400);
     if (!turnstileToken) return jsonError('Human verification required', 400);
 
@@ -38,6 +38,21 @@ export default {
         attachment.content.startsWith('iVBORw0KGgo') && /^[A-Za-z0-9+/]+={0,2}$/.test(attachment.content);
       if (!okName || !okBody) return jsonError('Invalid attachment', 400);
       attachments = [{ name: attachment.name, content: attachment.content }];
+    }
+
+    // Optional separate photo (JPG, PNG or WEBP). Lenient on purpose: an invalid photo is dropped
+    // and the card itself is still delivered.
+    const cardAttached = !!attachments;
+    let photoAttached = false;
+    if (photoAttachment && typeof photoAttachment === 'object') {
+      const m = typeof photoAttachment.name === 'string' && /^[A-Za-z0-9._-]{1,80}\.(jpg|png|webp)$/.exec(photoAttachment.name);
+      const c = photoAttachment.content;
+      const magic = { jpg: '/9j/', png: 'iVBORw0KGgo', webp: 'UklGR' };
+      if (m && typeof c === 'string' && c.length <= 4000000 && c.startsWith(magic[m[1]]) && /^[A-Za-z0-9+/]+={0,2}$/.test(c)) {
+        attachments = attachments || [];
+        attachments.push({ name: photoAttachment.name, content: c });
+        photoAttached = true;
+      }
     }
 
     const tsRes = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
@@ -67,7 +82,7 @@ export default {
     const emailBody = await emailRes.text();
 
     if (!emailRes.ok) return jsonError('Brevo error ' + emailStatus + ': ' + emailBody, 500);
-    return new Response(JSON.stringify({ ok: true, attached: !!attachments }), { status: 200, headers: { 'Content-Type': 'application/json', ...cors() } });
+    return new Response(JSON.stringify({ ok: true, attached: cardAttached, photoAttached }), { status: 200, headers: { 'Content-Type': 'application/json', ...cors() } });
   }
 };
 function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
