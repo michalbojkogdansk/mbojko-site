@@ -225,6 +225,12 @@
     .c-placeholder { opacity: 0.4; cursor: default; }
     a.c-card { text-decoration: none; color: inherit; }
     a.c-card .c-meta { color: var(--yellow); font-weight: 700; letter-spacing: 0.05em; }
+    .c-card.c-card-special { background: var(--yellow); }
+    .c-card.c-card-special:hover { background: #e6c200; }
+    .c-card.c-card-special .c-tag,
+    .c-card.c-card-special .c-title,
+    a.c-card.c-card-special .c-meta { color: #000; }
+    .c-card.c-card-special .c-divider { background: rgba(0,0,0,0.25); }
 
     /* ABOUT */
     .about-grid { background: var(--bg2); border: 1px solid var(--border); padding: 2.5rem; }
@@ -368,17 +374,17 @@
   <div class="carousel-wrap">
     <button class="carousel-btn prev" onclick="scrollCarousel('c3',-1)">&#8249;</button>
     <div class="carousel" id="c3">
+    <a href="/reports/special-edition-new-players/" class="c-card c-card-special" >
+      <div class="c-tag">Observability Market · Special Bi-weekly Update</div>
+      <div class="c-title">Twenty Observability Challengers From Outside the US</div>
+      <div class="c-divider"></div>
+      <div class="c-meta">Status as of December 6, 2026</div>
+    </a>
     <a href="/reports/2026-11-22/" class="c-card" >
       <div class="c-tag">Observability Market · Update #12</div>
       <div class="c-title">Observability Pipelines Get a Gartner Quadrant as Cribl Buys Tero</div>
       <div class="c-divider"></div>
       <div class="c-meta">November 9 - November 22, 2026</div>
-    </a>
-    <a href="/reports/2026-11-08/" class="c-card" >
-      <div class="c-tag">Observability Market · Update #11</div>
-      <div class="c-title">Earnings, a Forrester Wave and Agents Built Into the Developer Workflow</div>
-      <div class="c-divider"></div>
-      <div class="c-meta">October 26 - November 8, 2026</div>
     </a>
     <a href="/reports/q3-2026/" class="c-card" >
       <div class="c-tag">Observability Market · Quarterly Report</div>

@@ -7,10 +7,22 @@
     <language>en-gb</language>
     <managingEditor>michal@mbojko.com (Michal Bojko)</managingEditor>
     <webMaster>michal@mbojko.com (Michal Bojko)</webMaster>
-    <lastBuildDate>Wed, 25 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
     <ttl>336</ttl>
     <atom:link href="https://mbojko.com/reports/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Twenty Observability Challengers From Outside the US (Special Edition, December 6, 2026)</title>
+      <link>https://mbojko.com/reports/special-edition-new-players/</link>
+      <guid isPermaLink="false">mbojko-reports-special-edition-new-players</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Special Bi-weekly Update</category>
+      <description><![CDATA[
+        <p>A special edition profiling twenty observability and incident-response vendors from Europe, Israel, India, East Asia and Africa that the bi-weekly updates have not covered, with a map of where they are built.</p>
+        <p><strong>Covered:</strong> Tsuga, incident.io, ilert, Netdata, Better Stack, VictoriaMetrics, Zabbix, Axoflow, Parny, groundcover, Komodor, Lightrun, DataAgent, SigNoz, Last9, Middleware, Guance Cloud and TrueWatch, Greptime, WhaTap and Luciq.</p>
+        <p><a href="https://mbojko.com/reports/special-edition-new-players/">Read the special edition</a></p>
+      ]]></description>
+    </item>
     <item>
       <title>Observability Pipelines Get a Gartner Quadrant as Cribl Buys Tero (November 9 - November 22, 2026)</title>
       <link>https://mbojko.com/reports/2026-11-22/</link>

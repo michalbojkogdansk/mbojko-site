@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Edition: Twenty Observability Challengers From Outside the US</title>
+  <meta name="description" content="Special edition, status as of December 6, 2026: profiles of twenty observability and incident-response vendors from Europe, Turkey, Israel, India, East Asia and Africa, with funding, pricing, latest launches and risks.">
+  <meta name="author" content="Michał Bojko">
+  <link rel="canonical" href="https://mbojko.com/reports/special-edition-new-players/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mbojko.com/reports/special-edition-new-players/">
+  <meta property="og:title" content="Special Edition: Twenty Observability Challengers From Outside the US">
+  <meta property="og:description" content="Tsuga, incident.io, ilert, Netdata, Better Stack, VictoriaMetrics, Zabbix, Axoflow, Parny, groundcover, Komodor, Lightrun, DataAgent, SigNoz, Last9, Middleware, Guance Cloud, Greptime, WhaTap and Luciq">
+  <meta property="og:image" content="https://mbojko.com/assets/og/special-edition-new-players.png">
+  <meta property="og:site_name" content="mbojko.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Special Edition: Twenty Observability Challengers From Outside the US">
+  <meta name="twitter:description" content="Special edition, status as of December 6, 2026: profiles of twenty observability and incident-response vendors from Europe, Turkey, Israel, India, East Asia and Africa, with funding, pricing, latest launches and risks.">
+  <meta name="twitter:image" content="https://mbojko.com/assets/og/special-edition-new-players.png">
+  <link rel="alternate" type="application/rss+xml" title="Observability Market Reports: Michał Bojko" href="https://mbojko.com/reports/feed.xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Twenty Observability Challengers From Outside the US",
+    "description": "Special edition, status as of December 6, 2026: profiles of twenty observability and incident-response vendors from Europe, Turkey, Israel, India, East Asia and Africa, with funding, pricing, latest launches and risks.",
+    "url": "https://mbojko.com/reports/special-edition-new-players/",
+    "mainEntityOfPage": "https://mbojko.com/reports/special-edition-new-players/",
+    "image": "https://mbojko.com/assets/og/special-edition-new-players.png",
+    "datePublished": "2026-12-06T12:00:00+00:00",
+    "dateModified": "2026-12-06T12:00:00+00:00",
+    "inLanguage": "en",
+    "genre": "Special Edition",
+    "author": {
+      "@type": "Person",
+      "@id": "https://mbojko.com/#person",
+      "name": "Michał Bojko",
+      "url": "https://mbojko.com/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "@id": "https://mbojko.com/#person",
+      "name": "Michał Bojko",
+      "url": "https://mbojko.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mbojko.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Reports",
+        "item": "https://mbojko.com/reports/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Twenty Observability Challengers From Outside the US",
+        "item": "https://mbojko.com/reports/special-edition-new-players/"
+      }
+    ]
+  }
+  </script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#0b0d12;--bg2:#13151e;--border:rgba(255,255,255,0.08);--yellow:#FFD600;--white:#ffffff;--muted:#5a6070;--muted2:#8a92a6;--stripe:repeating-linear-gradient(-45deg,#FFD600 0px,#FFD600 8px,#111318 8px,#111318 18px)}
+    html{scroll-behavior:smooth}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:#e2e2e2;line-height:1.6}
+    .stripe-band{height:10px;background:var(--stripe);opacity:.85}
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(11,13,18,0.92);backdrop-filter:blur(14px);border-bottom:.5px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;height:54px}
+    .nav-logo{font-size:16px;font-weight:700;color:var(--white);text-decoration:none}
+    .nav-logo span{color:var(--yellow)}
+    .nav-right{display:flex;gap:1.5rem;align-items:center}
+    .nav-back{font-size:11px;font-weight:700;color:var(--muted2);text-decoration:none;letter-spacing:.06em;text-transform:uppercase;transition:color .15s}
+    .nav-back:hover{color:var(--yellow)}
+    .article-wrap{max-width:740px;margin:0 auto;padding:8rem 2.5rem 5rem}
+    .article-eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--yellow);margin-bottom:1rem;display:flex;align-items:center;gap:10px}
+    .article-eyebrow::before{content:"";display:block;width:32px;height:2px;background:var(--yellow)}
+    .article-title{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:800;color:var(--white);letter-spacing:-.025em;line-height:1.15;margin-bottom:1.5rem}
+    .article-meta{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--border)}
+    .article-meta-item{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+    .article-meta-item span{color:var(--muted2);font-weight:400}
+    .article-body{font-size:16px;color:#d0d0d0;line-height:1.85}
+    .article-body p{margin-bottom:1.5rem}
+    .article-body p:last-child{margin-bottom:0}
+    .article-body h2{font-size:13px;font-weight:700;color:var(--yellow);text-transform:uppercase;letter-spacing:.08em;margin:2.5rem 0 1rem;padding-top:2rem;border-top:1px solid var(--border)}
+    .article-body h2:first-child{margin-top:0;padding-top:0;border-top:none}
+    .article-body a{color:var(--yellow);text-decoration:none}
+    .article-body a:hover{text-decoration:underline}
+    .article-body ul{margin:.75rem 0 1.25rem 1.5rem}
+    .article-body li{font-size:15px;color:#d0d0d0;line-height:1.75;margin-bottom:.35rem}
+    .article-actions{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+    .btn-pdf{background:var(--yellow);color:#000;border:none;padding:10px 22px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:opacity .15s;display:inline-flex;align-items:center;gap:8px}
+    .btn-pdf:hover{opacity:.85}
+    .btn-copy{background:transparent;border:1px solid var(--border);color:var(--muted2);padding:10px 22px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:all .15s}
+    .btn-copy:hover{border-color:var(--yellow);color:var(--yellow)}
+    .copy-status{font-size:12px;color:var(--yellow);font-weight:700;display:none}
+    .back-link{font-size:12px;color:var(--muted2);text-decoration:none;font-weight:700;letter-spacing:.05em;text-transform:uppercase;transition:color .15s;margin-left:auto}
+    .back-link:hover{color:var(--yellow)}
+    footer{max-width:740px;margin:0 auto;padding:2rem 2.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;border-top:1px solid var(--border)}
+    .footer-left{font-size:11px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
+    .footer-links{display:flex;gap:2rem}
+    .footer-links a{font-size:11px;color:var(--muted);text-decoration:none;letter-spacing:.05em;text-transform:uppercase;font-weight:500;transition:color .15s}
+    .footer-links a:hover{color:var(--yellow)}
+    @media(max-width:640px){nav{padding:0 1.25rem}.article-wrap{padding:7rem 1.25rem 4rem}footer{padding:1.5rem 1.25rem;flex-direction:column;align-items:flex-start}.back-link{margin-left:0}}
+    @media print {
+      *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+      body{background:#fff;color:#111}
+      nav,.stripe-band,.article-actions,footer{display:none!important}
+      .article-wrap{padding:2rem 1.5rem;max-width:100%}
+      .article-eyebrow{color:#000;font-size:10px}
+      .article-eyebrow::before{background:#000}
+      .article-title{color:#000;font-size:24px}
+      .article-meta{border-bottom:1px solid #ccc}
+      .article-meta-item{color:#555}
+      .article-meta-item span{color:#333}
+      .article-body{color:#222;font-size:13px;line-height:1.7}
+      .article-body h2{color:#000;border-top:1px solid #ccc;font-size:11px}
+      .article-body a{color:#333}
+      .article-body a::after{content:" (" attr(href) ")";font-size:9px;color:#666}
+      .article-body li{color:#222}
+      .print-footer{display:block!important;border-top:1px solid #ccc;padding-top:1rem;margin-top:2rem;font-size:10px;color:#555;text-align:center}
+    }
+    .print-footer{display:none}
+  </style>
+  <style id="report-extras">
+    .cite-box{margin-top:3rem;padding:1.5rem;background:#13151e;border:1px solid rgba(255,255,255,0.08)}
+    .cite-text{font-size:14px;color:#d0d0d0;line-height:1.7;word-break:break-word;margin-bottom:1rem}
+    .cite-text em{font-style:italic}
+    .cite-status{font-size:12px;color:#FFD600;font-weight:700;margin-left:1rem;display:none}
+    @media print{.cite-box{background:#fff;border:1px solid #ccc}.cite-box .btn-copy,.cite-status{display:none!important}.cite-text{color:#222}.extras-title{color:#000}}
+    .related-reports{margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,0.08)}
+    .extras-title{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#FFD600;margin-bottom:1.25rem}
+    .related-list{display:grid;gap:.75rem}
+    .related-item{display:block;padding:1rem 1.25rem;background:#13151e;border:1px solid rgba(255,255,255,0.08);border-left:3px solid #FFD600;text-decoration:none;transition:border-color .15s}
+    .related-item:hover{border-color:#FFD600}
+    .related-tag{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a92a6;margin-bottom:.35rem}
+    .related-name{font-size:15px;font-weight:700;color:#fff;line-height:1.35}
+    @media print{.related-reports{display:none!important}}
+    .article-body h3{font-size:17px;font-weight:700;color:#fff;line-height:1.35;margin:2.25rem 0 .85rem}
+    .article-body h3 .h3-origin{font-size:12px;font-weight:700;color:#8a92a6;letter-spacing:.06em;text-transform:uppercase;margin-left:.5rem}
+    .summary-wrap{margin:1.5rem 0 2rem;overflow-x:auto;border:1px solid rgba(255,255,255,0.08);background:#13151e}
+    .summary-table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.5;color:#d0d0d0}
+    .summary-table th{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#FFD600;text-align:left;padding:.7rem .75rem;background:#1a1d28;border-bottom:1px solid rgba(255,255,255,0.12);white-space:nowrap}
+    .summary-table td{padding:.6rem .75rem;border-bottom:1px solid rgba(255,255,255,0.06);vertical-align:top}
+    .summary-table tr:last-child td{border-bottom:none}
+    .summary-table td:first-child{color:#fff;font-weight:700;white-space:nowrap}
+    .summary-table tr.region-row td{color:#8a92a6;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:#0b0d12;padding:.45rem .75rem}
+    .table-note{font-size:12px;color:#8a92a6;margin-top:-1rem;margin-bottom:2rem}
+    @media(max-width:640px){.summary-table{font-size:12px}}
+    @media print{
+      .article-body h3{color:#000;font-size:13px;margin:1.25rem 0 .5rem}
+      .article-body h3 .h3-origin{color:#555}
+      .summary-wrap{background:#fff;border:1px solid #ccc;overflow:visible}
+      .summary-table{color:#222;font-size:9.5px}
+      .summary-table th{background:#eee;color:#000;border-bottom:1px solid #bbb}
+      .summary-table td{border-bottom:1px solid #ddd}
+      .summary-table td:first-child{color:#000}
+      .summary-table tr.region-row td{background:#f5f5f5;color:#444}
+      .summary-table tr{page-break-inside:avoid}
+      .table-note{color:#555}
+      .article-body h3{page-break-after:avoid}
+    }
+    .report-figure{margin:2rem 0;border:1px solid rgba(255,255,255,0.08);background:#0b0d12;border-radius:4px;overflow:hidden;cursor:zoom-in;transition:border-color .15s}
+    .report-figure:hover{border-color:#FFD600}
+    .report-figure img{display:block;width:100%;height:auto}
+    .report-figure-caption{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:#13151e;color:#8a92a6;font-size:11px;letter-spacing:.05em;text-transform:uppercase;font-weight:700;padding:.6rem 1rem;border-top:1px solid rgba(255,255,255,0.08)}
+    .lightbox{display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,0.9);cursor:zoom-out;align-items:center;justify-content:center;padding:2rem}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:2px}
+    .lightbox-close{position:absolute;top:1.5rem;right:2rem;color:#fff;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:none;border:1px solid rgba(255,255,255,0.08);padding:8px 16px;cursor:pointer;border-radius:2px}
+    .lightbox-close:hover{border-color:#FFD600;color:#FFD600}
+    @media print{.report-figure{break-inside:avoid;cursor:default}.report-figure-caption span:last-child,.lightbox{display:none!important}}
+  </style>
+</head>
+<body>
+<div class="stripe-band"></div>
+<nav>
+  <a href="/" class="nav-logo">MB<span>.</span></a>
+  <div class="nav-right">
+    <a href="/reports/" class="nav-back">← Reports</a>
+    <a href="/contact/" class="nav-back" style="color:var(--yellow)">Contact</a>
+  </div>
+</nav>
+<div class="article-wrap">
+  <p class="article-eyebrow">Observability Market Report · Special Edition</p>
+  <h1 class="article-title">Twenty Observability Challengers From Outside the US</h1>
+  <div class="article-meta">
+    <div class="article-meta-item">Period <span>Status as of December 6, 2026</span></div>
+    <div class="article-meta-item">Author <span>Michał Bojko</span></div>
+    <div class="article-meta-item">Type <span>Special Edition</span></div>
+  </div>
+  <div class="article-body">
+    <p>The bi-weekly updates follow the news, and the news in observability is written mostly by Datadog, Dynatrace, Grafana Labs, Elastic, Splunk and a handful of well-funded startups. This special edition steps outside that cycle. It profiles twenty observability and incident-response vendors founded or built outside the United States that have not appeared in Updates #1 to #12: four from Western Europe, five from Central and Eastern Europe and Turkey, four from Israel, three from India, three from East Asia and one from Africa. Three criteria shaped the list. Every region with a visible vendor base had to be represented. Every company had to show recent activity, meaning a launch, a funding round, a pricing change or a new go-to-market push between June and December 2026. And together the twenty had to cover distinct approaches: bring-your-own-cloud platforms, open-source databases, on-call and incident tools, security log pipelines, Kubernetes remediation agents and mobile monitoring. Facts come from company pages, releases and trade coverage checked on December 6, 2026. Claims that only the vendor makes are attributed to the vendor, and facts dated before June 2026 are given as background.</p>
+
+    <h2>Patterns Across the Twenty</h2>
+
+    <p>Agents and MCP are now the default. Sixteen of the twenty ship an MCP server or a plugin for coding agents; no MCP server was found for Axoflow, Parny, DataAgent or Middleware. Several, including incident.io, ilert, Better Stack, groundcover, Komodor, Lightrun, Last9 and Luciq, now sell explicitly into the customer's own Claude Code, Codex, Cursor or Copilot sessions. The differentiation has moved to the evidence an agent works from and the autonomy it is allowed: eBPF telemetry in the customer's cloud at groundcover, live code-level snapshots at Lightrun, Kubernetes change history at Komodor, in-cluster state at DataAgent, and read-only defaults with defined autonomy levels at ilert.</p>
+
+    <p>Pricing splits along clear lines. Per-host and per-node models are used by groundcover ($30 to $50 per host), Netdata ($7 per node for infrastructure), Komodor (sales-quoted per node) and WhaTap (per host and per core), while DataAgent prices per cluster. Per-GB and per-event models are used by Better Stack ($0.10 per GB in the EU), SigNoz and Middleware ($0.30 per GB), Last9 (events, with conflicting public figures), Tsuga (a volume rate without public numbers) and TrueWatch (daily volume units). incident.io, ilert and Parny price per user, Luciq per daily active user of the customer's app, and Zabbix Cloud per value per second. Most of the twenty publish list prices; Tsuga, Axoflow, Komodor, Last9 and Luciq do not, and Lightrun publishes only its free tier. Bring-your-own-cloud deployment appears at Tsuga, groundcover, SigNoz, Middleware, Greptime and Last9, and the large platforms now offer it too, which turns it into a baseline expectation for regulated buyers.</p>
+
+    <p>The end of Opsgenie concentrates demand. Atlassian stopped new Opsgenie sales in June 2025 and will <a href="https://www.atlassian.com/blog/announcements/evolution-of-it-operations" target="_blank" rel="noopener">end support on April 5, 2027</a>, and four companies here are courting its users with different offers: incident.io with free overlap, ilert with a free migration service and CLI migration skills, Parny with six months of free on-call, and Better Stack with on-call at $29 per responder. US incorporation is the common legal pattern among the venture-backed names, with Better Stack, VictoriaMetrics, Netdata, Axoflow, SigNoz, Last9, Middleware and Greptime all presenting a US entity or address while building elsewhere. Capital follows two paths. A self-funded group of VictoriaMetrics, Zabbix, ilert and, after modest early rounds, Better Stack runs on revenue and publishes its prices. The venture-backed group is split between the few that raised large rounds in 2026 (groundcover, Tsuga, Guance and DataAgent) and a long tail whose last round dates from 2020 to 2023, including Netdata, Luciq, Last9, SigNoz, Middleware and WhaTap, while US AI SRE vendors such as Traversal raise at billion-dollar valuations.</p>
+
+    <h2>The Market and the Twenty at a Glance</h2>
+
+    <p>The market these companies work in is wide and unevenly funded. In the Observability and Analysis category of the CNCF landscape, 56 of 164 organizations list a headquarters outside the US, according to the <a href="https://landscape.cncf.io/data/full.json" target="_blank" rel="noopener">landscape data file</a> pulled on December 6. Tracxn counts 293 companies in its enterprise observability platform sector, 185 of them outside the US, yet <a href="https://tracxn.com/d/trending-business-models/startups-in-enterprise-observability-platform/__sRo7m762yN_Y-5tsOFzCN8Hc_R5tB-677K5gH8ZlKvo" target="_blank" rel="noopener">$4.98 billion of the $5.81 billion raised in that sector went to US companies</a>. The scale gap is just as wide: Datadog reported <a href="https://www.sec.gov/Archives/edgar/data/0001561550/000162828026069792/ex-991x20260930x8k.htm" target="_blank" rel="noopener">$1.197 billion of revenue in the third quarter of 2026 alone</a>, more than any company below raises or earns in a year. Several of the twenty are incorporated in Delaware or list a US address while their engineers sit in Kyiv, Bengaluru, Budapest or Tel Aviv. This edition groups them by where they were founded and where they build.</p>
+
+    <figure class="report-figure" onclick="openLightbox()">
+      <img src="/assets/reports-special-edition-new-players-map.svg" alt="Map of where the twenty challengers are built: incident.io in London, Tsuga in Paris, ilert in Cologne, Better Stack in Prague, Axoflow in Budapest, Zabbix in Riga, VictoriaMetrics in Kyiv, Netdata in Athens, Parny in Düzce, Luciq in Cairo, groundcover, Komodor, Lightrun and DataAgent in Tel Aviv, Middleware in Ahmedabad, SigNoz and Last9 in Bengaluru, Guance in Shanghai, Greptime in Hangzhou and WhaTap in Seoul.">
+      <figcaption class="report-figure-caption"><span>Where the twenty are built</span><span>Click to enlarge</span></figcaption>
+    </figure>
+
+    <div class="summary-wrap">
+      <table class="summary-table">
+        <thead>
+          <tr><th>Company</th><th>Origin / base</th><th>Segment</th><th>Funding (disclosed)</th><th>Pushing now</th></tr>
+        </thead>
+        <tbody>
+          <tr class="region-row"><td colspan="5">Western Europe</td></tr>
+          <tr><td>Tsuga</td><td>Paris, France</td><td>BYOC observability platform</td><td>About $45M; $35M Series A, Jun 2026</td><td>Bring-your-own-agent, sales build-out in Europe and US</td></tr>
+          <tr><td>incident.io</td><td>London, UK</td><td>Incident response, on-call, AI SRE</td><td>Just over $96M; last round Apr 2025</td><td>Unified Investigations agent, Opsgenie and PagerDuty switching programs</td></tr>
+          <tr><td>ilert</td><td>Cologne, Germany</td><td>Alerting, on-call, AI SRE</td><td>Bootstrapped</td><td>AI SRE GA, open-source CLI, Opsgenie migration</td></tr>
+          <tr><td>Netdata</td><td>Greek founder; Netdata, Inc., San Francisco</td><td>Per-second infrastructure monitoring</td><td>About $31M; last round 2020</td><td>OTel traces, RUM and synthetics preview</td></tr>
+          <tr class="region-row"><td colspan="5">Central and Eastern Europe and Turkey</td></tr>
+          <tr><td>Better Stack</td><td>Czech and Slovak founders; Delaware entity</td><td>Uptime, on-call, logs, AI SRE</td><td>About $28.6M; profitable since 2023 (company)</td><td>Better Stack Cloud hosting, coding-agent plugins</td></tr>
+          <tr><td>VictoriaMetrics</td><td>Founded in Kyiv; US headquarters</td><td>Open-source metrics, logs, traces</td><td>Bootstrapped</td><td>VictoriaStack, North America sales, keyless Enterprise</td></tr>
+          <tr><td>Zabbix</td><td>Riga, Latvia</td><td>Open-source infrastructure monitoring</td><td>No VC</td><td>Zabbix 8.0 LTS with OTel APM and MCP</td></tr>
+          <tr><td>Axoflow</td><td>Hungarian founders; US-based</td><td>Security log pipelines</td><td>$10M</td><td>SIEM migration, Gartner Niche Player placement</td></tr>
+          <tr><td>Parny</td><td>Düzce, Turkey</td><td>On-call and AI incident analysis</td><td>$300K pre-seed</td><td>Opsgenie migration offer, Parny AI</td></tr>
+          <tr class="region-row"><td colspan="5">Israel</td></tr>
+          <tr><td>groundcover</td><td>Tel Aviv; US offices</td><td>eBPF, BYOC observability</td><td>$160M; $100M Series C, Jul 2026</td><td>Wand acquisition, Investigations, autonomous rightsizing</td></tr>
+          <tr><td>Komodor</td><td>Tel Aviv</td><td>Kubernetes operations, AI SRE</td><td>$90M (company); IBM Ventures, Nov 2026</td><td>Agentic Operations Platform</td></tr>
+          <tr><td>Lightrun</td><td>Israel; New York datelines</td><td>Live runtime debugging, AI SRE</td><td>$110M; last round Apr 2025</td><td>Runtime history for coding agents, SAP focus</td></tr>
+          <tr><td>DataAgent</td><td>Tel Aviv</td><td>Kubernetes remediation agent</td><td>$10M pre-seed</td><td>DataAgent Lab with K8sGPT detection pack</td></tr>
+          <tr class="region-row"><td colspan="5">India</td></tr>
+          <tr><td>SigNoz</td><td>Bengaluru; SigNoz Inc.</td><td>Open-core OTel platform</td><td>$6.5M; last round 2023</td><td>MCP server 1.0, Noz assistant, LLM tracing</td></tr>
+          <tr><td>Last9</td><td>Bengaluru; California brand</td><td>High-cardinality telemetry</td><td>About $13M; last round 2022</td><td>Hosted MCP, custom MCPs in Last9 AI</td></tr>
+          <tr><td>Middleware</td><td>Ahmedabad and San Francisco</td><td>Full-stack platform, AI SRE</td><td>$6.5M seed, 2023</td><td>OpsAI Skills, fixes from Slack</td></tr>
+          <tr class="region-row"><td colspan="5">East Asia</td></tr>
+          <tr><td>Guance Cloud / TrueWatch</td><td>Shanghai; Singapore brand</td><td>Full-stack SaaS and private deployment</td><td>About $15M round, Oct to Nov 2026</td><td>Overseas expansion, OWL CLI and MCP</td></tr>
+          <tr><td>Greptime</td><td>China-built; Greptime Inc., US</td><td>Open-source observability database</td><td>Several million USD</td><td>v1.3, native PromQL engine in nightly</td></tr>
+          <tr><td>WhaTap</td><td>Seoul, South Korea</td><td>APM and infrastructure SaaS</td><td>KRW 12B Series B, 2021</td><td>GPU and AI-agent monitoring, ASEAN push</td></tr>
+          <tr class="region-row"><td colspan="5">Africa</td></tr>
+          <tr><td>Luciq</td><td>Cairo engineering; US-led sales</td><td>Mobile observability</td><td>About $54M; last round 2022</td><td>Agentic mobile RCA, CLI and agent skills</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">Funding figures are as disclosed by the companies or reported by the press; "company" marks figures only the vendor states.</p>
+
+    <h2>Western Europe</h2>
+
+    <h3>Tsuga <span class="h3-origin">Paris, France</span></h3>
+
+    <p>Tsuga was founded in Paris in 2024 by Gabriel-James Safar and Sébastien Deprez, both former Datadog product and engineering leaders who had earlier built Madumbo, a startup Datadog acquired in 2019. After about two years in stealth it launched publicly with a <a href="https://tech.eu/2025/11/05/tsuga-emerges-from-stealth-with-10m-to-modernize-observability-in-the-ai-era/" target="_blank" rel="noopener">$10 million seed round led by General Catalyst</a> in November 2025, which is background for this period. On June 23, 2026 it closed a <a href="https://thenextweb.com/news/tsuga-35-million-series-a-observability" target="_blank" rel="noopener">$35 million Series A led by Singular</a>, with General Catalyst returning and DST Global, QuantumLight, Picus Capital and Databricks Ventures joining, bringing the total to about $45 million. <a href="https://www.lemondeinformatique.fr/actualites/lire-la-start-up-francaise-en-observabilite-tsuga-leve-pres-de-31-meteuro-100536.html" target="_blank" rel="noopener">Le Monde Informatique reported</a> about 40 employees at the time and a target of about 120 by 2027, with engineers hired in France and most salespeople abroad.</p>
+
+    <p>The company sells to enterprises and scale-ups with data-residency or multi-cloud requirements and says its average contract value is in six figures. Named customers on its <a href="https://tsuga.com" target="_blank" rel="noopener">homepage</a> include Le Monde, Camunda, Buk, Black Forest Labs and Hippocratic AI. An <a href="https://aws.amazon.com/solutions/case-studies/tsuga-case-study/" target="_blank" rel="noopener">AWS case study</a> reports, on the vendor's figures, that Le Monde tripled its monitored services in three months while cutting mean time to detect by 30% and mean time to resolve by 50%. The architecture is bring-your-own-cloud by default: the data plane runs in the customer's AWS, Azure or GCP account, telemetry sits in the customer's object storage under the customer's encryption keys, and Tsuga manages a control plane over mTLS. Logs, metrics, traces, profiles, RUM and session replay are covered, ingestion is OpenTelemetry and Prometheus compatible, and an MCP server and CLI ship with the product. The homepage describes one flat rate per gigabyte ingested, with retention and fields included and storage and compute billed to the customer's own cloud account without markup. TNW's funding coverage described the model differently, as having no per-byte ingestion charge, and no public price points exist to settle the difference. TNW also quotes the company as reaching several million dollars of contracted ARR within about six months of leaving stealth.</p>
+
+    <p>Since the Series A, Tsuga has pushed a "bring your own agent" message, published in a July 6 post on its <a href="https://tsuga.com/blog" target="_blank" rel="noopener">blog</a> that pitches running the observability AI agent inside the customer's cloud. It exhibited at AWS re:Invent from December 1 to 3. No new product release, pricing change or funding was found for September to December. The 2027 plan is commercial: sales hiring in Belgium, the Netherlands, Luxembourg, Germany, Switzerland, Dubai and the US, then Spain and Italy. The main risk is that its headline differentiator is spreading: Datadog has added <a href="https://www.techtarget.com/it-infrastructure/news/366644272/Datadog-observability-breaks-away-from-SaaS-with-BYOC" target="_blank" rel="noopener">BYOC log management</a> and Grafana Labs <a href="https://grafana.com/about/press/2025/10/08/grafana-labs-redefines-observability-economics-with-adaptive-telemetry-bring-your-own-cloud-and-fedramp-authorized-cloud/" target="_blank" rel="noopener">launched BYOC in October 2025</a>, while Tsuga's traction figures rest on company statements alone.</p>
+
+    <h3>incident.io <span class="h3-origin">London, UK</span></h3>
+
+    <p>incident.io was founded in London in 2021 by Stephen Whitworth, Pete Hamilton and Chris Evans, who met at Monzo. It has raised just over $96 million, most recently a <a href="https://techcrunch.com/2025/04/10/incident-io-raises-62m-at-a-400m-valuation-to-help-it-teams-move-fast-when-things-break" target="_blank" rel="noopener">$62 million Series B led by Insight Partners in April 2025</a> at a reported valuation of about $400 million, which is background for this period. No 2026 round was found. Headcount is not published. The company has offices in San Francisco and New York, and in November 2026 it was hiring San Francisco sales staff, including a strategic account executive role, according to <a href="https://aisreweekly.substack.com/p/ai-sre-weekly-nov-19-2026-the-pager" target="_blank" rel="noopener">AI SRE Weekly</a>.</p>
+
+    <p>Its customers are engineering organizations that start incident work in Slack or Microsoft Teams. TechCrunch named Netflix, Linear, Ramp and Etsy in 2025, and by November 2026 the company's boilerplate read "trusted by Notion, Linear, Ramp and 2,000+ companies". The <a href="https://incident.io/pricing" target="_blank" rel="noopener">pricing page</a> lists a free Basic plan, Team at $15 per user per month on annual billing ($19 monthly) plus $10 for on-call, Pro at $25 plus $20 for on-call, an on-call-only plan at $20, and custom Enterprise terms with a 99.99% uptime SLA. The AI SRE is an add-on for Pro and Enterprise without a published price. The product covers incident response, on-call, status pages, post-mortems and workflows, and its <a href="https://incident.io/ai-sre" target="_blank" rel="noopener">AI SRE</a> drafts code fixes and opens pull requests from Slack for engineers to review. The <a href="https://incident.io/changelog" target="_blank" rel="noopener">changelog</a> lists a hosted MCP server in public beta, a plugin that brings incident.io skills into coding agents, and migration tools that import PagerDuty escalation policies and mirror schedules back to PagerDuty during cutover.</p>
+
+    <p>The AI SRE product was renamed Investigations in July, and a November 17 changelog entry merged the chat agent and Investigations under one agent. The go-to-market leans on competitors' customers: an <a href="https://incident.io/rescue/opsgenie" target="_blank" rel="noopener">Opsgenie Rescue Program</a> offers free overlap without double billing ahead of Opsgenie's end of support on April 5, 2027, and a PagerDuty program announced in May offers up to 12 months free. The risk is category convergence. PagerDuty, Datadog and Rootly all sell AI SRE bundled with paging, the rivalry with Rootly turned public in November when Rootly questioned the anonymous quotes on incident.io's comparison page, and the absence of a public AI SRE price makes the add-on hard to benchmark.</p>
+
+    <h3>ilert <span class="h3-origin">Cologne, Germany</span></h3>
+
+    <p>ilert grew out of a 2009 master's thesis, is based in Cologne and carries a copyright line that runs from 2011. CEO Birol Yildiz and his co-founders met at REWE digital, according to the <a href="https://www.ilert.com/about-us" target="_blank" rel="noopener">about page</a>. The company has taken no venture capital. Its <a href="https://www.ilert.com/press" target="_blank" rel="noopener">press page</a> lists a June 2025 podcast that described a team of about 20 and a "highly profitable" business, which is the latest available figure and comes from the company's side. ilert is a Silver member of both the CNCF and Linux Foundation Europe, and in March 2026 it published an <a href="https://github.com/iLert/ilert-cli" target="_blank" rel="noopener">open-source CLI under Apache 2.0</a>.</p>
+
+    <p>Its market is European mid-market and enterprise IT operations, with REWE digital and adesso among named users and a "made and hosted in Germany" pitch backed by ISO 27001 and GDPR compliance. The <a href="https://www.ilert.com/pricing" target="_blank" rel="noopener">pricing page</a> lists a free plan for up to five users, Pro at $19 per user per month with a three-user minimum, Scale at $39 and Enterprise from $49 on annual billing, with AI credits included in each tier and inbound call routing at $10 per user. The product combines alerting, on-call, voice call routing, status pages, incident management, service topology and an AI SRE. ilert describes that agent as read-only by default: the first autonomy level is live, two higher levels are defined and disabled, and a human decides on any action, as set out in its <a href="https://www.ilert.com/blog/top-ai-sre-tools" target="_blank" rel="noopener">November 13 comparison of AI SRE tools</a>. An MCP connector reaches out to other systems, with an AWS MCP integration added in September and a PostgreSQL MCP server in August.</p>
+
+    <p>The second half of 2026 was dense. The <a href="https://docs.ilert.com/changelog/2026/august-2026" target="_blank" rel="noopener">August changelog</a> added the CLI with migration skills for PagerDuty and Opsgenie, a handover from AI root-cause analysis into a declared incident. In <a href="https://docs.ilert.com/changelog/2026/september-2026" target="_blank" rel="noopener">September</a>, AI SRE Investigations reached general availability, together with service topology and a service health dashboard. A native OpenNMS integration followed on November 5, ilert attended OSMC in Nuremberg from November 17 to 19, and holiday on-call planning features shipped on December 1. For Opsgenie users it offers a <a href="https://docs.ilert.com/knowledge-base/getting-started-and-onboarding/opsgenie-to-ilert-migration-guide" target="_blank" rel="noopener">free migration service</a> with configuration review, training and a customer success manager. The risk is scale: a team of about 20 with no published customer count competes with incident.io and PagerDuty for the same Opsgenie cohort. Its messaging is also out of step, since the changelog reports AI SRE as generally available while the pricing page still describes AI features as a closed beta.</p>
+
+    <h3>Netdata <span class="h3-origin">Greek founder; Netdata, Inc., San Francisco</span></h3>
+
+    <p>Netdata is a remote-first company whose legal entity, Netdata, Inc., uses a San Francisco mailing address in its <a href="https://www.netdata.cloud/terms/" target="_blank" rel="noopener">terms of service</a>. Its founder and CEO, Costa Tsaousis, is Greek, and the <a href="https://www.netdata.cloud/about/" target="_blank" rel="noopener">about page</a> dates the company to 2016 and lists 30 employees plus more than 690 open-source contributors. Funding is background: a <a href="https://techcrunch.com/2019/09/25/netdata-a-monitoring-startup-with-50-year-old-founder-announces-17m-series-a" target="_blank" rel="noopener">$17 million Series A led by Bain Capital Ventures in 2019</a> and a $14.2 million extension led by Bessemer in 2020, with no round since. The agent is licensed GPL-3.0 and has 81,800 GitHub stars, while the dashboard is closed source under the Netdata Cloud UI License.</p>
+
+    <p>The user base runs from homelab owners to large fleets; the company says its largest single installation exceeds 100,000 nodes and names customers such as the Falkland Islands Government, TMB Barcelona, Nodecraft and LANCOM Systems. The <a href="https://www.netdata.cloud/pricing/" target="_blank" rel="noopener">pricing page</a> is detailed: Community is free for up to five nodes, Homelab costs $90 a year, Infrastructure is $7 per node per month on annual billing ($8.75 monthly), APM is $15 per node, network devices $2 each, RUM $250 a month for 500,000 sessions, synthetic browser tests $250 a month for 125,000 runs and AI Investigations $300 a month for 100, with Enterprise required above 500 nodes. The technical base is a per-second agent with its own local time-series database, parent and child streaming and machine-learning anomaly detection on each agent. The company reports more than 1.5 million daily downloads.</p>
+
+    <p>The release train since summer has turned an infrastructure monitor into a broader suite. Version 2.11.0 in August added network topology and made logs a first-class signal. <a href="https://github.com/netdata/netdata/releases/tag/v2.12.0" target="_blank" rel="noopener">Version 2.12.0 on September 30</a> added OpenTelemetry traces in early access on a purpose-built columnar trace store, Redfish out-of-band hardware monitoring and team-written "Infrastructure Knowledge" for the AI root-cause feature. <a href="https://github.com/netdata/netdata/releases/tag/v2.13.0" target="_blank" rel="noopener">Version 2.13.0 on November 19</a> introduced Digital Experience Monitoring in preview, with RUM, Core Web Vitals, Playwright synthetic journeys and Lighthouse audits, together with an OpenTelemetry service map, a rebuilt Anomaly Advisor and a new Cloud interface with AWS and Azure workspaces in early access. Three risks stand out. The company has 30 people and no new capital since 2020 while its product surface widens quickly. The closed dashboard licence drew objections from distribution packagers, recorded in a <a href="https://bugs.gentoo.org/933873" target="_blank" rel="noopener">Gentoo bug report</a> and a <a href="https://lists.debian.org/debian-legal/2023/08/msg00003.html" target="_blank" rel="noopener">2023 debian-legal thread</a>. And the Windows build of 2.12.0 was withdrawn after crash-on-start reports.</p>
+
+    <h2>Central and Eastern Europe and Turkey</h2>
+
+    <h3>Better Stack <span class="h3-origin">Czech and Slovak founders; Better Stack, Inc., Delaware</span></h3>
+
+    <p>Better Stack started as an uptime monitoring tool and is now incorporated as <a href="https://betterstack.com/terms" target="_blank" rel="noopener">Better Stack, Inc., a Delaware corporation</a>, with founders Juraj Masar (CEO) and Veronika Kolejak (COO) and a team the company describes as spread across Czechia, Slovakia, the Netherlands, the US and Canada. Aggregators list Prague as its base. Its funding is background: an <a href="https://betterstack.com/press/series-a/" target="_blank" rel="noopener">$18.6 million Series A led by Creandum in July 2022</a> and a <a href="https://betterstack.com/blog/raises-10m/" target="_blank" rel="noopener">$10 million round led by KAYA in January 2024</a>, about $28.6 million in total. In that 2024 post the company said it had become "unintentionally profitable" in 2023, and in November 2025 it announced an <a href="https://betterstack.com/blog/esop-buyback/" target="_blank" rel="noopener">employee share buyback of more than $5 million</a>. The last company-stated headcount was 28, reported by <a href="https://techcrunch.com/2024/01/25/observability-platform-better-stack-secures-10m-cash-infusion/" target="_blank" rel="noopener">TechCrunch in January 2024</a>.</p>
+
+    <p>Better Stack targets developer-led teams and the mid-market, with a strong pull among AI-native companies and developer-tool makers. Its <a href="https://betterstack.com/blog/betterstack-launches-cloud/" target="_blank" rel="noopener">December 1 post</a> cites 10,000 existing customers, up from 1,400 in July 2022, and the <a href="https://betterstack.com/pricing" target="_blank" rel="noopener">pricing page</a> names General Motors, Hugging Face, Fortinet, Raspberry Pi Foundation, Brave and Modal. Pricing is public and aggressive: log and trace ingestion costs $0.10 per GB in the EU, $0.15 in the US and $0.35 in Singapore, an on-call responder costs $29 a month on annual billing, and the AI SRE is billed at per-model token prices. The product bundles uptime checks, status pages, on-call, logs, metrics, eBPF-based tracing, error tracking, session replay and the AI SRE on one bill.</p>
+
+    <p>A fortnightly changelog carried the autumn launches: <a href="https://betterstack.com/blog/changelog-16-fix-errors-with-ai-sre/" target="_blank" rel="noopener">AI SRE that turns an error into a pull request</a> on September 9, <a href="https://betterstack.com/blog/changelog-17-wake-up-your-ai-agent-before-getting-paged/" target="_blank" rel="noopener">root-cause analysis before on-call is paged</a> on October 1, native mobile apps on October 15, a <a href="https://betterstack.com/blog/changelog-19-better-stack-plugin-for-claude/" target="_blank" rel="noopener">plugin for Claude</a> on October 29 and a <a href="https://betterstack.com/blog/changelog-20-better-stack-plugin-for-codex/" target="_blank" rel="noopener">Codex plugin with more than 150 MCP tools</a> on November 20. The biggest move came on December 1 with Better Stack Cloud, a hosting service with managed Kubernetes and PostgreSQL on Dell servers in Tier III facilities in Portland, Philadelphia and Prague. EU servers start at $5.53 a month, and the company's own comparison puts a sample workload at about $1,449 against about $15,255 on AWS. The same post names the 2027 plan: smart CI/CD, hosted environments for coding agents and cybersecurity products. The risks are concrete. The pricing FAQ states that Better Stack is not HIPAA compliant, which closes off US healthcare, and a company that has raised about $28.6 million is now entering a capital-intensive hosting market without saying whether it owns or rents its facilities.</p>
+
+    <h3>VictoriaMetrics <span class="h3-origin">Founded in Kyiv; US headquarters</span></h3>
+
+    <p>VictoriaMetrics was founded in Kyiv in 2018 by four engineers: Aliaksandr Valialkin, the CTO and author of fasthttp, Roman Khavronenko, Dzmitry Lazerka and CEO Artem Navoiev. In April 2022 the founders and core engineers <a href="https://victoriametrics.com/blog/april-2022-company-status-update" target="_blank" rel="noopener">relocated from Ukraine to Western Europe</a>, and <a href="https://www.theregister.com/2023/12/11/victoriametrics_interview/" target="_blank" rel="noopener">The Register</a> later described the company as headquartered in San Francisco. It has never raised venture capital. A <a href="https://www.storagenewsletter.com/?p=306720" target="_blank" rel="noopener">November 25 release</a> describes it as bootstrapped and profitable, with more than 70 employees after 50% headcount growth in 2026, more than a billion downloads and more than 21,000 GitHub stars across repositories. The core VictoriaMetrics, VictoriaLogs and VictoriaTraces projects are Apache 2.0, and the Enterprise binaries require a signed contract for production use.</p>
+
+    <p>Its buyers replace Prometheus, Thanos or in-house time-series databases at large scale. The company names MongoDB, Spotify, Grammarly, DreamHost, Adidas and Wix. <a href="https://victoriametrics.com/products/cloud/" target="_blank" rel="noopener">VictoriaMetrics Cloud</a> starts at $200 a month for 500,000 active series and VictoriaLogs at $200 a month for 800 logs per second, also sold through AWS Marketplace. Self-hosted Enterprise is quote-based. The company is open about its funnel: an August post is titled <a href="https://victoriametrics.com/blog/open-source-is-good-marketing/" target="_blank" rel="noopener">"Open Source Is Good Marketing"</a>.</p>
+
+    <p>The autumn agenda was about completing the stack and selling it in the US. VictoriaTraces became generally available in VictoriaMetrics Cloud on October 12. On November 5 the company announced it was <a href="https://victoriametrics.com/blog/victoriametrics-is-expanding-in-north-america/" target="_blank" rel="noopener">expanding in North America</a> with US-based sales, customer success and developer advocacy hires. At KubeCon North America on November 10 it presented <a href="https://cloudnativenow.com/uncategorized/victoriametrics-debuts-victoriastack-open-source-observability-stack-for-metrics-logs-and-traces/" target="_blank" rel="noopener">VictoriaStack</a>, which combines metrics, logs and traces behind one OTLP-based query layer. On December 3 it <a href="https://victoriametrics.com/blog/victoriametrics-november-ecosystem-updates/" target="_blank" rel="noopener">removed the licence key from Enterprise builds</a>: from VictoriaMetrics v1.156.0, VictoriaLogs v1.54 and vmanomaly v1.33.0, an <code>-eula</code> flag records acceptance of the Enterprise agreement in place of keys and expiry dates. Anyone can now evaluate Enterprise features, while production use still requires a signed Enterprise contract. The same update listed MCP servers for metrics, logs, traces and anomaly detection. The risk is monetization at small scale: revenue depends on converting Apache 2.0 users into contracts or Cloud spend, the North America push is run by a team of about 70 against Grafana Labs, and adoption of the newer products trails the core, with about 2,600 stars for VictoriaLogs and 530 for VictoriaTraces against 18,300 for VictoriaMetrics.</p>
+
+    <h3>Zabbix <span class="h3-origin">Riga, Latvia</span></h3>
+
+    <p>Zabbix is the veteran of this list. The software was first released in 2001, the company's story "began in 2005" according to its <a href="https://www.zabbix.com/about" target="_blank" rel="noopener">about page</a>, and founder Alexei Vladishev still runs it as CEO from Riga, with offices in the US, Brazil, Mexico, Japan and France. No venture funding has been found; the business runs on support subscriptions, training, consulting and Zabbix Cloud. The product is fully open source and moved from GPLv2 to AGPLv3 with version 7.0 in June 2024, which is background for this period. Headcount and revenue are not published.</p>
+
+    <p>Zabbix sells to enterprises, telecom operators, governments and managed service providers that want self-hosted infrastructure and network monitoring, largely through a channel of more than 250 partners worldwide, as the company states in its <a href="https://www.zabbix.com/pr/pr915" target="_blank" rel="noopener">8.0 release announcement</a>. In Latin America it reported about 25% growth in 2025, more than 50 partners in ten countries and more than 4,200 Zabbix Cloud users, figures published as branded content in <a href="https://tiinside.com.br/28/04/2026/zabbix-cresce-25-na-america-latina-e-aposta-em-parceiros-para-impulsionar-expansao-regional/" target="_blank" rel="noopener">TI Inside</a> in April 2026. The software itself is free, while <a href="https://www.zabbix.com/cloud" target="_blank" rel="noopener">Zabbix Cloud</a> is priced by new values per second: 50 for $50 a month, 1,000 from $750 and 10,000 from $5,000. Its strengths are a 25-year installed base, deep templates for network, hardware and operating-system monitoring, and data sovereignty by default for self-hosted deployments.</p>
+
+    <p>Zabbix 8.0 LTS, released on November 5, is the largest change in years. Described on the <a href="https://www.zabbix.com/whats_new_8_0" target="_blank" rel="noopener">What's New page</a> and by <a href="https://linuxiac.com/zabbix-8-0-lts-monitoring-platform-released-with-opentelemetry-clickhouse-and-ai-integration/" target="_blank" rel="noopener">Linuxiac</a>, it adds OpenTelemetry-based APM with proxies that receive OTLP over gRPC, an official MCP server that respects existing user roles, ClickHouse as a history backend (the company claims tenfold performance) and a complex event processing engine for correlation, deduplication and suppression. Full support runs to November 30, 2029 and limited support to November 30, 2031. A mobile app was announced for shortly after 8.0; the site banner presents it as available while Linuxiac reported at release that it had not yet shipped. The risks are the AGPL licence, which can deter vendors that embed or modify Zabbix, an APM capability that is days old next to incumbents with years of maturity, and modest developer mindshare, with about 6,700 GitHub stars on the mirror.</p>
+
+    <h3>Axoflow <span class="h3-origin">Hungarian founders; US-based</span></h3>
+
+    <p>Axoflow describes itself as a "US-based cybersecurity startup with European origins" and was founded in 2023, according to its <a href="https://axoflow.com/about" target="_blank" rel="noopener">about page</a>. CEO Balázs Scheidler created syslog-ng and co-founded Balabit, CTO Sándor Guba created the Logging Operator for Kubernetes, and Neil Boyd leads sales. It has raised $10 million: a $3.6 million pre-seed in 2023 from Credo Ventures, e2VC and Notion Capital, and a $7 million seed led by EBRD Venture Capital in January 2025, both background. Headcount and office details are not disclosed. Its open-source AxoSyslog distribution is compatible with syslog-ng; the commercial platform is proprietary.</p>
+
+    <p>The market is security operations: lean security teams, large enterprises, government, industry and healthcare running Splunk, Microsoft Sentinel or QRadar and looking to cut SIEM ingestion costs or switch platforms. No customer is named publicly. Case studies are anonymized, and the vendor logos on the <a href="https://axoflow.com/" target="_blank" rel="noopener">homepage</a> link to integration documentation. Pricing is available only through sales. The product line runs from collection (AxoEdge) through classification, reduction and routing (AxoRouter) to an edge buffer, a Parquet warm tier in the customer's object storage (AxoLake), in-stream Sigma detection (AxoDetect, in early access) and a management console. The company claims automatic parsing of hundreds of log formats, alerts when a source goes silent, throughput of up to 1.3 TB per day per core and more than 50% lower ingestion cost.</p>
+
+    <p>Axoflow was named a Niche Player in Gartner's first Magic Quadrant for Observability Pipelines, dated November 12, 2026; the report itself was covered in <a href="/reports/2026-11-22/">Update #12</a>, and Axoflow published <a href="https://axoflow.com/blog/gartner-magic-quadrant-observability-pipelines-security-teams" target="_blank" rel="noopener">its own post on the placement</a> on December 3. The product calendar shows where it is heading: <a href="https://axoflow.com/blog/long-term-log-storage-parquet" target="_blank" rel="noopener">long-term Parquet storage</a> in June, <a href="https://axoflow.com/blog/closing-the-data-detection-gap" target="_blank" rel="noopener">in-stream detection</a> in July, a series of SIEM migration guides from August to November covering Cortex XSIAM, Google SecOps, Microsoft Sentinel and <a href="https://axoflow.com/blog/crowdstrike-next-gen-siem-cut-ingest-costs" target="_blank" rel="noopener">CrowdStrike Next-Gen SIEM</a>, and <a href="https://axoflow.com/blog/axosyslog-splunk-hec-elastic-bulk-arrow-flight" target="_blank" rel="noopener">AxoSyslog releases</a> in September that added Splunk HEC and Elastic Bulk sources and an Apache Arrow Flight destination. General availability of AxoDetect is the visible next step. The risk is the competitive set: a three-year-old company with $10 million faces Cribl and two platform vendors, Datadog and Dynatrace through Bindplane, that were placed as Leaders in the same quadrant. The open-source reputation has also stayed with the original project, with 118 GitHub stars for AxoSyslog against 2,388 for upstream syslog-ng.</p>
+
+    <h3>Parny <span class="h3-origin">Düzce, Turkey</span></h3>
+
+    <p>Parny is the smallest company here. It was founded in 2024 and operates as Parny Teknoloji A.Ş., whose <a href="https://parny.io/privacy-policy" target="_blank" rel="noopener">privacy policy</a> gives a registered address in Düzce Teknopark. Co-founder and CEO Berkay Özuygur previously founded Bestcloudfor.me, a managed SRE and DevOps provider. In September 2025, as background, Parny received a <a href="https://webrazzi.com/2025/09/04/webrazzi-gsyf-ilk-yatirimini-parnyye-yapti/" target="_blank" rel="noopener">$300,000 pre-seed investment at a $3 million valuation</a> from the Webrazzi Startup-1 fund, its first deal. By July 2026 the team counted seven people, and the company told <a href="https://webrazzi.com/2026/07/10/yapay-zeka-odakli-altyapilar-icin-gorunurluk-olay-mudahalesi-ve-on-call-yonetimi-platformu-parny/" target="_blank" rel="noopener">Webrazzi</a> it had more than 3,000 users, mostly outside Turkey.</p>
+
+    <p>Parny targets SRE, DevOps and on-call teams at small and mid-sized companies and sits on top of an existing monitoring stack. No customers are named. The <a href="https://parny.io/pricing" target="_blank" rel="noopener">pricing page</a> lists a free plan, Basic at $16 a month and Premium at $32 a month with unlimited calls and SMS and Parny AI for up to five assets, plus an uptime add-on of 50 monitors for $20 a month; it does not say whether prices are per user. Parny AI, which reached general availability in July, produces root cause, blast radius, health assessment and next-action suggestions, with role personas for DevOps, database and security users. The <a href="https://parny.io/" target="_blank" rel="noopener">homepage</a> claims 47% lower MTTR and 82% fewer false positives without giving a methodology.</p>
+
+    <p>Its current push is an <a href="https://parny.io/opsgenie-migration" target="_blank" rel="noopener">Opsgenie migration offer</a>: a built-in importer pulls users, teams, integrations and schedules through an Opsgenie API key, both systems can run in parallel before cutover, and users migrated through Parny's service get six months of Parny On-call free, with Parny AI billed separately. The company's stated plans include an automation layer that applies fixes with user approval and a meaningful share of the global market, with no dates attached. The risk is scale: seven people and $300,000 against PagerDuty, incident.io, Better Stack and ilert, all chasing the same Opsgenie users before the window closes on April 5, 2027.</p>
+
+    <h2>Israel</h2>
+
+    <h3>groundcover <span class="h3-origin">Tel Aviv; offices in Boston and San Francisco</span></h3>
+
+    <p>groundcover was founded in 2021 by CEO Shahar Azulay and CTO Yechezkel Rabinovich. On July 29, 2026 it raised a <a href="https://www.groundcover.com/news/groundcover-raises-100-million-series-c" target="_blank" rel="noopener">$100 million Series C led by One Peak</a>, with Morgan Stanley Expansion Capital joining and Zeev Ventures, Angular Ventures, Heavybit and Jibe returning, for a total of $160 million. <a href="https://www.calcalistech.com/ctechnews/article/r19aupvrme" target="_blank" rel="noopener">Calcalist reported</a> a valuation of about $500 million, a headcount of 140 that had doubled in a year with about 80 in Israel, and revenue in the tens of millions of dollars. The company says it has more than 250 paying customers, tripled ARR year over year and signed several seven-figure contracts.</p>
+
+    <p>Its sensor uses eBPF to collect telemetry without code changes and supports OpenTelemetry natively, and the default deployment is bring-your-own-cloud: the data plane runs in the customer's account and groundcover manages it. The <a href="https://www.groundcover.com/pricing" target="_blank" rel="noopener">pricing page</a> charges per monitored host: free with 12-hour retention, Pro at $30 per host per month, Enterprise at $35 and on-premise at $50, independent of data volume, while the customer pays its own cloud costs for the backend. Named customers on the <a href="https://www.groundcover.com/customers" target="_blank" rel="noopener">customers page</a> skew toward Kubernetes-heavy mid-market companies such as Cresta, Nobl9, BigBasket, Lemonade, Similarweb and Riskified, with vendor-reported cost reductions of 50% to 87%. Gartner gave groundcover an <a href="https://www.groundcover.com/news/groundcover-named-an-honorable-mention-in-the-2026-gartner-r-magic-quadrant-for-observability-platforms" target="_blank" rel="noopener">Honorable Mention in the 2026 Magic Quadrant for Observability Platforms</a>. Azulay's own framing in Calcalist is direct: the company wants to replace Datadog.</p>
+
+    <p>The autumn turned groundcover from observing toward acting. On September 24 it <a href="https://www.calcalistech.com/ctechnews/article/z83qwhs4f" target="_blank" rel="noopener">acquired Wand</a>, a ten-person Kubernetes resource optimizer, for an undisclosed price that Calcalist put at several tens of millions of dollars. On October 14 it launched <a href="https://siliconangle.com/2026/10/14/groundcover-lets-claude-and-codex-hand-production-investigations-to-its-own-agent/" target="_blank" rel="noopener">agent-to-agent observability</a>, which lets Claude, Codex, Cursor and Kiro query its data over MCP or hand an investigation to the groundcover agent. On November 3 Wand's technology became an <a href="https://siliconangle.com/2026/11/03/groundcover-turns-its-wand-acquisition-into-a-kubernetes-right-sizing-beta/" target="_blank" rel="noopener">Autonomous Infrastructure beta</a> that adjusts CPU and memory requests from observed behavior. Sources differ on its price: SiliconANGLE reported no additional cost during the beta, while the pricing page lists a $20 per host per month add-on, which reads as the post-beta price. A KubeCon sensor update followed on November 9, including Datadog sketch and DogStatsD support that eases migration, and on November 19 <a href="https://thenewstack.io/groundcover-ai-incident-investigations/" target="_blank" rel="noopener">Investigations</a> introduced a shared incident workspace where a moderator agent must confirm the evidence before a root cause is accepted. The risks: BYOC is now offered by Datadog and Grafana as well, the Gartner standing sits below the quadrant itself, and the per-host price excludes the customer-side cloud costs that grow with ingestion.</p>
+
+    <h3>Komodor <span class="h3-origin">Tel Aviv, Israel</span></h3>
+
+    <p>Komodor was founded around 2020 in Tel Aviv by CEO Ben Ofiri and CTO Itiel Shwartz; the founding year comes from aggregators. Its last disclosed priced round is background: a <a href="https://techcrunch.com/2022/05/12/komodor-is-building-kubernetes-troubleshooting-platform-for-the-masses/" target="_blank" rel="noopener">$42 million Series B led by Tiger Global in May 2022</a> that brought the total to $67 million. The company now states total funding of $90 million without naming the later investors, a gap of about $23 million against public records. On November 10, 2026 it announced a <a href="https://dealroom.co/news/171590-ibm-ventures-backs-komodor-s-push-to-run-ai-agents-in-production/" target="_blank" rel="noopener">strategic investment from IBM Ventures</a>, amount undisclosed, which IBM explains in its own post, <a href="https://www.ibm.com/new/announcements/why-ibm-invested-in-komodor" target="_blank" rel="noopener">Why IBM Invested in Komodor</a>. The company says it passed 100 employees in 2025.</p>
+
+    <p>Komodor sells to enterprise platform, SRE and DevOps teams running Kubernetes at scale and highlights Fortune 500 customers in financial services, healthcare and retail. Its case studies cite ControlUp, Lacework, FISPAN, Digibee and Forter, with vendor-reported MTTR reductions between about 50% and 74%. Komodor publishes no price list; its FAQ describes pricing by the average number of nodes, quoted by sales, and the product is listed on <a href="https://aws.amazon.com/marketplace/pp/prodview-d32vxllvsjbj6" target="_blank" rel="noopener">AWS Marketplace</a>. Its foundation is Kubernetes change tracking and troubleshooting, and its open-source helm-dashboard has about 5,900 GitHub stars. Klaudia, its AI agent, has grown from a troubleshooting assistant into a multi-agent system. In February, as background, <a href="https://itbrief.com.au/story/komodor-triples-arr-as-ai-reshapes-sre-cloud-spend" target="_blank" rel="noopener">the company said</a> ARR had tripled since Klaudia's launch and new-customer contract value had risen 2.5 times, without absolute figures.</p>
+
+    <p>On September 16 Komodor launched its <a href="https://vmblog.com/news/komodor-launches-agentic-operations-platform-combining-ready-to-run-automation-with-a-comprehensive-backbone-for-custom-agents/" target="_blank" rel="noopener">Agentic Operations Platform</a>, with prebuilt workflows for AI SRE, cost optimization and software operations, more than 50 agents, skills and MCP integrations, a backbone to run custom agents, and governance over who can invoke an agent with which credentials. November content set out a four-step trust ladder, from shadow mode to autonomous action, that requires 50 or more incidents and a right-cause rate above 90% before an agent graduates, as summarized by <a href="https://aisreweekly.substack.com/p/ai-sre-weekly-nov-19-2026-the-pager" target="_blank" rel="noopener">AI SRE Weekly</a>. No announcement tied to KubeCon North America or re:Invent was found. The risk is funding asymmetry in a crowded field: the same newsletter reported Traversal's $120 million Series B at a $1 billion valuation in November, while Komodor's growth claims come without absolute numbers and its funding total does not reconcile with public data.</p>
+
+    <h3>Lightrun <span class="h3-origin">Israel; New York datelines</span></h3>
+
+    <p>Lightrun is an Israel-based company, as <a href="https://techcrunch.com/2025/04/28/lightrun-grabs-70m-using-ai-to-debug-code-in-production/" target="_blank" rel="noopener">TechCrunch</a> describes it, led by CEO Ilan Peleg and CTO Leonid Blouvshtein, with press releases datelined New York. It has raised $110 million, most recently a <a href="https://lightrun.com/press/lightrun-secures-70m-series-b-to-redefine-software-resilience-and-shape-the-future-of-autonomous-application-remediation/" target="_blank" rel="noopener">$70 million Series B co-led by Accel and Insight Partners in April 2025</a>, with Citi among the participants. At that time it reported 4.5 times revenue growth in 2024 and a team that doubled during the year. No 2026 round and no current headcount were found.</p>
+
+    <p>Lightrun targets large enterprises, especially financial services. Customers named in 2025 coverage include ADP, AT&amp;T, Citi, ICE/NYSE, Inditex, Microsoft, Priceline, Salesforce and SAP, and the homepage cites vendor figures such as AT&amp;T cutting MTTR from five hours to 30 minutes. The <a href="https://lightrun.com/pricing/" target="_blank" rel="noopener">pricing page</a> offers a free AI SRE tier for Slack and the web with core triage and root-cause analysis, while Pro and Enterprise tiers for both the AI SRE and its runtime product are custom, with on-premise deployment in Enterprise. Its distinctive capability is live runtime debugging: snapshots, logs and metrics can be added to running production code without a redeploy. A patented sandbox, introduced with the <a href="https://lightrun.com/blog/lightrun-launches-ai-sre/" target="_blank" rel="noopener">AI SRE launch in February 2026</a>, lets the agent create new evidence against live execution, and an MCP interface lets coding agents validate changes at build time. Lightrun says it is recognized in the 2026 Gartner Market Guide for AI SRE Tooling.</p>
+
+    <p>No major press release appeared between September and December. The product news came on November 12 with <a href="https://lightrun.com/blog/power-your-ai-agents-with-runtime-history/" target="_blank" rel="noopener">Lightrun 1.97 and "runtime history"</a>: a Runtime Collector stores every snapshot hit at no extra cost, three new MCP tools let Claude Code, Cursor, Codex and Copilot search past production behavior before placing a new snapshot, and default retention rose from 10 to 30 days, configurable to 90. The homepage now presents "The Agentic Platform for Enterprise Resilience", and recent posts focus on SAP month-end close, RISE with SAP and S/4HANA migrations. The risks are a funding gap of about 20 months while AI SRE rivals raise much larger rounds, a narrowing bet on enterprise application landscapes, and pricing that is opaque above the free tier.</p>
+
+    <h3>DataAgent <span class="h3-origin">Tel Aviv, Israel</span></h3>
+
+    <p>DataAgent was founded in January 2026 by CEO Ishay Yaari and CTO Nati Shalom, who previously ran Cloudify, which Dell acquired in 2023 for a reported sum of about $100 million. It <a href="https://www.prnewswire.com/il/news-releases/dataagent-emerges-from-stealth-and-launches-remediation-first-platform-with-10-million-pre-seed-funding-302866110.html" target="_blank" rel="noopener">emerged from stealth on September 1</a> with a $10 million pre-seed round led by MizMaa Ventures and Alicorn Venture Partners, 15 employees and infrastructure in the US and Israel. A later release dates the round to January 2026, so it most likely closed at founding and was announced in September.</p>
+
+    <p>The target is enterprises running production Kubernetes, with North America as the commercial focus according to <a href="https://siliconangle.com/2026/09/01/dataagent-raises-10m-to-let-ai-fix-production-faults-inside-kubernetes-clusters/" target="_blank" rel="noopener">SiliconANGLE</a>. No customers or design partners are named. The <a href="https://www.data-agent.co/pricing/" target="_blank" rel="noopener">pricing page</a> charges per cluster per year: a free Community tier with detection and root-cause analysis and no automated remediation, Starter at $5,000 per cluster for up to 300 pods, Pro at $25,000 for up to 5,000 pods and Enterprise above that. The approach is remediation first: the agent restores service by restarting, scaling or rolling back, and runs deep analysis afterwards. It runs inside the cluster as an overlay on existing monitoring, keeps telemetry local, and raises autonomy per failure class from recommendations through dry runs to autonomous action, as <a href="https://cloudnativenow.com/features/dataagent-emerges-from-stealth/" target="_blank" rel="noopener">Cloud Native Now</a> described it. Yaari's pitch targets ingest-based pricing directly, and the company claims up to 90% lower observability spend.</p>
+
+    <p>At KubeCon North America on November 9 it released <a href="https://www.prnewswire.com/news-releases/dataagent-releases-self-service-lab-for-building-autonomous-sres-with-k8sgpt-302933197.html" target="_blank" rel="noopener">DataAgent Lab</a>, a local kind-cluster environment with sample services, Prometheus, Grafana and the CNCF K8sGPT project, plus an Apache 2.0 detection pack that extends K8sGPT without forking it and flags early signs of crash loops and out-of-memory kills. A CLI through Homebrew and a remediation template followed on <a href="https://github.com/data-agent-co" target="_blank" rel="noopener">GitHub</a>. That GitHub organization matters for the open-source claim: the September launch said the agent is open source and free to run standalone, yet the public repositories hold the lab, the template and the installer, and no source for the in-cluster remediation agent was found. The other risks are trust in software that changes production on its own diagnosis, which Cloud Native Now raised at launch, and the early stage of an eleven-month-old company with no named customers.</p>
+
+    <h2>India</h2>
+
+    <h3>SigNoz <span class="h3-origin">Bengaluru; SigNoz Inc.</span></h3>
+
+    <p>SigNoz was founded in 2021 by CEO Pranay Prateek and CTO Ankit Nayan and went through Y Combinator's Winter 2021 batch. The <a href="https://www.ycombinator.com/companies/signoz" target="_blank" rel="noopener">YC profile</a> lists San Francisco and a team of 38, while engineering operates from Bengaluru. Funding is background: <a href="https://techcrunch.com/2023/09/28/open-source-datadog-rival-signoz-lands-on-the-cloud-with-6-5m-investment" target="_blank" rel="noopener">$6.5 million announced in September 2023, led by SignalFire</a>, with no disclosed round since. The project is open core: code outside the enterprise directories is MIT licensed and the enterprise code carries its own licence, as the <a href="https://github.com/SigNoz/signoz/blob/main/LICENSE" target="_blank" rel="noopener">repository licence file</a> sets out. With 32,798 GitHub stars on December 6 it is by far the most-starred project among the twenty.</p>
+
+    <p>SigNoz positions itself as an OpenTelemetry-native alternative to Datadog, built on ClickHouse, and its <a href="https://signoz.io/" target="_blank" rel="noopener">homepage</a> claims more than 10,000 engineering teams, with logos from AI startups such as Sarvam AI to Cisco and Oracle. The <a href="https://signoz.io/pricing/" target="_blank" rel="noopener">pricing page</a> is fully public: a free self-hosted Community Edition, a Teams cloud plan at $49 a month that includes $49 of usage, logs and traces at $0.30 per GB with 15-day retention rising to $1.40 for a year, metrics at $0.10 per million samples, unlimited users and hosts, a startup plan at $19 a month, and Enterprise from $4,000 a month with dedicated cloud, BYOC or supported self-hosting. The company lists SOC 2 Type II and HIPAA compliance.</p>
+
+    <p>Releases came roughly weekly, with ten minor versions between late September and December 2. The <a href="https://signoz.io/changelog/" target="_blank" rel="noopener">changelog</a> shows an AI assistant called Noz arriving in SigNoz Cloud in October, a Thread View that displays LLM traces as conversations on October 28, AI trace-based alerts, and finer-grained roles scoped by service and environment. The <a href="https://github.com/SigNoz/signoz-mcp-server/releases" target="_blank" rel="noopener">SigNoz MCP server reached version 1.0.0 on November 23</a>, and the company exhibited at KubeCon North America with a pitch for observability used by both teams and AI agents. The risks are capital and migration load. More than three years have passed without a disclosed round, and self-hosted users are absorbing heavy changes: since <a href="https://github.com/SigNoz/signoz/releases" target="_blank" rel="noopener">v0.149.0</a>, log bodies are dual-ingested, which the release notes say requires additional collector and ClickHouse resources and disk space, and several version 1 APIs were removed in November.</p>
+
+    <h3>Last9 <span class="h3-origin">Bengaluru; California brand</span></h3>
+
+    <p>Last9 brands itself "Made in California. Since 2020." on its <a href="https://last9.io/about-us/" target="_blank" rel="noopener">about page</a>, while its operating base is in Bengaluru. Co-founders are CEO Nishant Modak and Kuldeep Dhankar, with Aditya Godbole as CTO. It has raised about $13 million, including an <a href="https://inc42.com/buzz/last9-raises-11-mn-series-a-round-led-by-sequoia-capital-india" target="_blank" rel="noopener">$11 million Series A led by Sequoia Capital India in April 2022</a>, now Peak XV, which is background; no later round has been found. Headcount is not published. Its MCP server is open source under Apache 2.0; the platform is proprietary.</p>
+
+    <p>The company focuses on high-cardinality telemetry for large consumer and fintech platforms. Customers listed on the about page include Replit, Tata 1mg, Pine Labs, Jubilant FoodWorks, Baylor Genetics, Mobile Premier League and CleverTap. Last9 states that it was named a Gartner Cool Vendor in AI for SRE and Observability in 2025. Pricing is event based, and the public figures conflict: the official pricing page did not show plan figures when checked, <a href="https://toolradar.com/tools/last9/pricing" target="_blank" rel="noopener">Toolradar</a> lists a free plan with 100 million events a month and a Pro plan at $280 a month for a billion events, while other aggregators quote $1,150 a month for the same volume. The list price should be treated as unconfirmed.</p>
+
+    <p>Last9's main bet in 2026 is to make its data usable by agents. It runs a <a href="https://last9.io/docs/ai/mcp-for-agents/" target="_blank" rel="noopener">hosted MCP server</a> with about 25 tools, including trace waterfalls, change-impact analysis, emerging log patterns and Prometheus range queries, with OAuth for IDEs and tokens for agents and CI. The <a href="https://github.com/last9/last9-mcp-server/releases" target="_blank" rel="noopener">open-source MCP server</a> shipped five releases between October 28 and December 5. The <a href="https://last9.io/changelog/" target="_blank" rel="noopener">changelog</a> added custom knowledge and external MCP servers inside Last9 AI on October 20, alert coverage in the MCP server on November 10 and no-data alerts on November 30. The risks are opaque pricing in a segment where SigNoz and Middleware publish per-GB rates, and capital: there has been no disclosed round since 2022, and Peak XV said in September that the bar for Indian Series A and B rounds <a href="https://techcrunch.com/2026/09/28/peak-xv-goes-bigger-at-seed-with-new-surge-cohort-as-series-a-bar-rises/" target="_blank" rel="noopener">"has gone up pretty significantly"</a>.</p>
+
+    <h3>Middleware <span class="h3-origin">Ahmedabad and San Francisco</span></h3>
+
+    <p>Middleware was founded in 2022 by Laduram Vishnoi and went through Y Combinator's Winter 2023 batch. Its <a href="https://middleware.io/about-us/" target="_blank" rel="noopener">about page</a> lists offices in San Francisco and Ahmedabad, and the <a href="https://www.ycombinator.com/companies/middleware" target="_blank" rel="noopener">YC profile</a> shows a team of 40. Its only disclosed round is background: a <a href="https://siliconangle.com/?p=625976" target="_blank" rel="noopener">$6.5 million seed in August 2023</a>. The platform is proprietary and the agent is open source.</p>
+
+    <p>Middleware sells full-stack observability to startups and mid-market teams: APM, RUM, logs, Kubernetes, synthetics and LLM observability, with an AI SRE called OpsAI. The <a href="https://middleware.io/pricing/" target="_blank" rel="noopener">pricing page</a> offers a free plan with 100 GB of data, 1,000 RUM sessions, 20,000 synthetic checks and two million OpsAI tokens, then pay-as-you-go at $0.30 per GB across logs, metrics and traces, $1 per 1,000 RUM sessions and $1 per 5,000 synthetic checks; root-cause analysis and fixes are billed per token at an unpublished rate. Public customer proof is thin, with one named customer, Corgi, on the about page. OpsAI launched in May 2026, which is background, with the company claiming it auto-resolves more than 80% of production issues, ingests Datadog and Grafana alerts and opens GitHub pull requests.</p>
+
+    <p>The September <a href="https://middleware.io/product-updates/" target="_blank" rel="noopener">product updates</a> added SLOs, a "Fix with OpsAI" action in Slack and log pattern anomaly detection. The <a href="https://middleware.io/product-updates/october-2026/" target="_blank" rel="noopener">October update</a> introduced OpsAI Skills, with built-in skills for incidents, errors, latency, Kubernetes, databases and LLM observability plus importable custom skills, persistent project context and an Oracle Cloud Infrastructure integration. No November update had been published by December 6. Middleware's agent strategy centers on its own OpsAI, and MCP does not appear in its autumn updates. The risk is that AI SRE has become standard across the Indian tier, with Last9, OpenObserve, NudgeBee and Doctor Droid pitching similar layers, while Middleware's last disclosed capital is a 2023 seed.</p>
+
+    <h2>East Asia</h2>
+
+    <h3>Guance Cloud and TrueWatch <span class="h3-origin">Shanghai, China; Singapore brand</span></h3>
+
+    <p>Guance Cloud, founded and led by CEO Jiang Shuomiao, is positioned as a "Chinese Datadog": a full-stack SaaS covering more than 650 technology stacks on its own time-series database. The product was formerly branded DataFlux, and the operating company recently separated from Zhuyun to run independently. In November <a href="https://dealroom.co/news/172671-guance-cloud-raises-15m-series-a-to-build-a-chinese-datadog/" target="_blank" rel="noopener">Dealroom reported</a> a Series A and A+ of about CNY 100 million, roughly $15 million, led by Fangguang Capital with Qianhe Capital and Changzhou Science and Education Town, for R&amp;D, AI and overseas expansion; <a href="https://pitchhub.36kr.com/project/2316978701224457" target="_blank" rel="noopener">36Kr</a> records it as a strategic round in October 2026. The same 36Kr record shows the legal entity raising earlier rounds, including an Alibaba Cloud stake in 2024.</p>
+
+    <p>Internationally the platform is sold as TrueWatch by TrueWatch Technology Inc. Pte. Ltd., a Singapore company incorporated in November 2024 with offices in Singapore, Indonesia and Taiwan. The link is visible in code: Guance's open-source collector defines both a Guance and a TrueWatch brand in its <a href="https://github.com/GuanceCloud/datakit/blob/master/cmd/make/build/brand.go" target="_blank" rel="noopener">build configuration</a>, while the legal ownership relationship has not been disclosed. Guance told Dealroom that overseas revenue exceeds 60% of the total and that it targets 70% in 2027, citing banks in the Philippines and Indonesia, a Singapore transport company and an African media group without naming them. <a href="https://www.truewatch.com/pricing" target="_blank" rel="noopener">TrueWatch pricing</a> is usage based and billed daily, for example $1.30 per million traces and $0.40 per million log rows, with a Toby AI add-on at $300 per workspace per month for three agents. In China, Guance sells SaaS, dedicated and private deployments billed per workspace.</p>
+
+    <p>Product cadence is fast. The OWL CLI and MCP server went from version 1.4 on September 23 to 1.9.1 on November 20, according to its <a href="https://docs.guance.com/en/owl/changelog-2026/" target="_blank" rel="noopener">changelog</a>, and the Obsy AI assistant gained raw profiling downloads and context-aware group-chat replies on November 30. The <a href="https://www.truewatch.com/news" target="_blank" rel="noopener">TrueWatch newsroom</a> lists SOC 2 Type II in August, a PeerSpot Customer Choice "Rising Star" award on October 30, a mobile app on November 11, a booth at the Singapore FinTech Festival on November 16 and a partnership with MTS on AI healthcare reliability in Singapore on November 20. The risk is opacity: the overseas revenue figures are company disclosures, no overseas customer is named, and the corporate relationship between Guance and TrueWatch is undisclosed, which regulated buyers in Southeast Asia may want clarified.</p>
+
+    <h3>Greptime <span class="h3-origin">China-built; Greptime Inc., US</span></h3>
+
+    <p>Greptime was founded in 2022 and open-sourced GreptimeDB that November. Founder and CEO Dennis Zhuang previously led Ant Group's intelligent monitoring team, and co-founders Ning Sun and Jeremy Feng serve as CTO and technical VP. The <a href="https://greptime.com/about" target="_blank" rel="noopener">about page</a> names the legal entity as Greptime Inc. with addresses in Sunnyvale, California and Spring, Texas, while the founders and early investors are Chinese. Disclosed funding is small and background: an <a href="https://greptime.com/blogs/2022-11-24-Greptime-angel-round-completed" target="_blank" rel="noopener">angel round of several million dollars in November 2022</a> led by Glory Ventures, and a further round of several million reported in August 2024. Third-party estimates put the team at 10 to 16 people. The core is Apache 2.0, with a commercial Enterprise edition.</p>
+
+    <p>GreptimeDB is a Rust database for metrics, logs and traces on object storage, aimed at teams that want one store in place of Prometheus long-term storage, Loki or Elasticsearch, and Tempo or Jaeger. Named users include DeepXplore, which migrated from Thanos, and Hebo, according to the company's <a href="https://greptime.com/blogs/2026-04-21-greptimedb-four-years-retrospective" target="_blank" rel="noopener">four-year retrospective</a>. A November post by Greptime's CEO <a href="https://greptime.com/blogs/2026-11-04-openai-spark-observability" target="_blank" rel="noopener">summarizes two OpenAI conference talks</a> describing Spark metrics, events and logs flowing into GreptimeDB at millions to tens of millions of new series per day; it is the vendor's account of those talks and covers Spark telemetry only. <a href="https://greptime.com/pricing" target="_blank" rel="noopener">Managed Enterprise</a> starts at $290 a month, BYOC is custom, and the repository had 6,871 stars on December 6.</p>
+
+    <p><a href="https://github.com/GreptimeTeam/greptimedb/releases/tag/v1.3.0" target="_blank" rel="noopener">Version 1.3.0 on October 28</a> accepted Prometheus native histograms and OpenTelemetry exponential histograms by default, added an opt-in Trace V2 pipeline with Jaeger support and an experimental semantic entity graph of services, hosts, containers and Kubernetes objects, which agents can query through the GreptimeDB MCP server. Patch releases followed on November 13 and 30. The <a href="https://greptime.com/blogs/2026-11-30-greptimedb-monthly-report.html" target="_blank" rel="noopener">November 30 monthly report</a> describes version 1.4 work in nightly builds: a native PromQL engine that the company says is much faster in internal tests, off by default, and bulk writes over PostgreSQL <code>COPY FROM STDIN</code> at about 2.53 million points per second on one machine in its own benchmark. The risks: a very small team, a few million dollars of disclosed capital, GitHub traction about a fifth of SigNoz's, a marquee reference that rests on its own write-up, and headline v1.4 features that remain experimental.</p>
+
+    <h3>WhaTap Labs <span class="h3-origin">Seoul, South Korea</span></h3>
+
+    <p>WhaTap Labs is a Seoul company led by CEO Lee Dong-in, with an office in Gwangju, a Japanese subsidiary set up in 2024 and an Indonesian branch, according to its <a href="https://whatap.io/en/info" target="_blank" rel="noopener">company page</a> and Korean press. Its last confirmed funding is background: a <a href="https://www.venturesquare.net/world/?p=321" target="_blank" rel="noopener">KRW 12 billion Series B in June 2021</a> led by KB Investment. A KRW 20 billion Series C was reported as in progress in 2024 and has not been confirmed as closed. The company is unlisted.</p>
+
+    <p>WhaTap is the most domestic company in this edition. A <a href="https://www.venturesquare.net/en/1129669/" target="_blank" rel="noopener">November 18 VentureSquare report</a> cites more than 1,200 customers, of which 42 are overseas, including LG Uplus, KT, Hyundai Engineering, the Ministry of the Interior and Safety, the Korea Disease Control and Prevention Agency, Indonesia's Smartfren and Japan's Nagoya Bank. The same report describes Hyundai Engineering saving about KRW 1 billion and halving incident response time after replacing a foreign monitoring tool, as the company presents it. Pricing on the <a href="https://www.whatap.io/en/pricing/" target="_blank" rel="noopener">pricing page</a> is classic per host and per core: APM at $20 per vCPU, servers at $10 per host with five free, Kubernetes at $1 per container, logs at $0.04 per million log units and GPU monitoring at $40 to $160 per GPU. Its moat in Korea is certification: it holds the CSAP cloud security certification required for public-sector SaaS, GS Grade 1 and several ISO standards, and the company says it was the only Korean vendor in Gartner's 2025 Market Guide for Infrastructure Monitoring Tools.</p>
+
+    <p>On November 12 WhaTap won the SaaS Grand Prize, with the Minister of Science and ICT award, at the GIX 2026 Global Intelligent Software Awards for its performance management cloud service. New products include GPU monitoring, AI-agent observability, a natural-language assistant and an <a href="https://github.com/whatap/whatap-open-mcp" target="_blank" rel="noopener">open-source MCP server</a> created in February. Coverage repeats an ambition to expand in ASEAN and North America, but no dated plan, new subsidiary or new round has been found. The risk follows from the numbers: about 3.5% of customers are overseas by the company's own count, and the last confirmed capital is from 2021, which makes a credible entry into North America against Datadog-scale vendors hard to fund.</p>
+
+    <h2>Africa</h2>
+
+    <h3>Luciq <span class="h3-origin">Cairo engineering; US-led commercial team</span></h3>
+
+    <p>Luciq is the former Instabug, a Y Combinator Winter 2016 company whose <a href="https://www.ycombinator.com/companies/luciq" target="_blank" rel="noopener">YC profile</a> still lists Cairo, Egypt and a team of 250. Co-founders Moataz Soliman and Omar Gabr remain in the company, while commercial leadership is US based: Jim Douglas became CEO in February 2025, as the <a href="https://www.luciq.ai/newsroom" target="_blank" rel="noopener">newsroom</a> and earlier interviews record. No source confirms a move of headquarters to the US. Funding totals about $54 million, the last round being a <a href="https://techcrunch.com/2022/05/17/instabug-lands-46m-to-help-keep-your-apps-from-crashing" target="_blank" rel="noopener">$46 million Series B led by Insight Partners in May 2022</a>. The rebrand to Luciq on September 24, 2025, with an "agentic mobile observability" message, is background for this period.</p>
+
+    <p>Luciq sells only to mobile engineering teams, mostly at consumer-app companies in retail and delivery, social, telecom, airlines and gaming. The company names Instacart, Pinterest, T-Mobile, Southwest Airlines and Adobe Photoshop among its users. <a href="https://www.luciq.ai/pricing" target="_blank" rel="noopener">Pricing</a> is a single full-platform plan priced on daily active user tiers plus seats, with no charge for logs, sessions or traces, no public price points and no free tier; the company sells through demos and proofs of concept. The product covers crash and ANR reporting, session replay that the company says captures every session without sampling, app performance, release management and in-app bug reporting, with PII masking on the device. AWS named Luciq a Rising Star Technology Partner of the Year in its 2025 regional awards.</p>
+
+    <p>The agentic layer was packaged in a <a href="https://www.luciq.ai/blog/ai-root-cause-analysis-mobile" target="_blank" rel="noopener">July 13 post</a>: a crash aggregation engine that can run fully on-premise without an external LLM, detect, triage and resolve agents where the resolve agent proposes cited code fixes, natural-language dashboards, an MCP server and agent skills. A <a href="https://www.luciq.ai/blog/mobile-observability-cli" target="_blank" rel="noopener">Luciq CLI</a> followed on July 22 with the same tool surface as the MCP server and symbol uploads for CI pipelines. From September to December no dated launch, funding, partnership or leadership news was found, and the newsroom's latest item is from June 8, although the company's <a href="https://github.com/luciqai" target="_blank" rel="noopener">GitHub organization</a> shows active SDK, CLI and agent-skill development into December. The risks are capital, with no round since 2022, pressure from free Firebase Crashlytics and from full-stack vendors that bundle mobile RUM, and growth evidence that leans on vendor-curated app-store tracking data.</p>
+
+    <h2>What to Watch</h2>
+
+    <p>Opsgenie reaches end of support on April 5, 2027, when Atlassian cuts access and deletes unmigrated data; the share of that cohort won by incident.io, ilert, Parny and Better Stack will be the first measurable test of their switching programs. Greptime has no release date for GreptimeDB v1.4, whose native PromQL engine is in nightly builds and off by default. Better Stack has named smart CI/CD, hosted environments for coding agents and cybersecurity products for 2027, on top of a hosting service launched on December 1. Netdata's RUM and synthetic monitoring are in preview, and its OpenTelemetry traces in early access, with no general availability dates. Zabbix 8.0 LTS, released on November 5, will show in 2027 whether its OTel APM, ClickHouse backend and MCP server move existing users beyond infrastructure monitoring, and whether the mobile app's availability is confirmed.</p>
+
+    <p>Several smaller milestones are dated or announced. VictoriaMetrics plans to remove Holt-Winters and Isolation Forest models in vmanomaly v1.34.0 and is hiring in North America. groundcover's Autonomous Infrastructure beta is expected to convert into a paid add-on, with public cloud pricing and AWS cost-and-usage data as the stated next inputs. Axoflow's AxoDetect remains in early access. Tsuga is building toward about 120 employees and sales offices across Europe, Dubai and the US in 2027, and Guance has set a target of 70% overseas revenue for the same year. DataAgent has yet to publish source code for its remediation agent, and Middleware and Luciq have published no dated product news since October and July.</p>
+  </div>
+  <div class="article-actions">
+    <button class="btn-pdf" onclick="window.print()">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>
+      Download PDF
+    </button>
+    <button class="btn-copy" onclick="copyLink()">Copy link</button>
+    <span class="copy-status" id="cs">Copied!</span>
+    <a href="/reports/" class="back-link">← All reports</a>
+  </div>
+  <section class="cite-box" aria-label="Cite this report">
+    <p class="extras-title">Cite this report</p>
+    <p class="cite-text" id="cite-text">Bojko, M. (2026, December 6). <em>Twenty Observability Challengers From Outside the US</em>. mbojko.com. https://mbojko.com/reports/special-edition-new-players/</p>
+    <button class="btn-copy" onclick="copyCitation()">Copy citation</button><span class="cite-status" id="cite-cs">Copied!</span>
+  </section>
+  <section class="related-reports" aria-label="Related reports">
+    <p class="extras-title">Related reports</p>
+    <div class="related-list">
+      <a href="/reports/2026-11-22/" class="related-item"><div class="related-tag">Update #12 · November 9 - November 22, 2026</div><div class="related-name">Observability Pipelines Get a Gartner Quadrant as Cribl Buys Tero</div></a>
+      <a href="/reports/2026-11-08/" class="related-item"><div class="related-tag">Update #11 · October 26 - November 8, 2026</div><div class="related-name">Earnings, a Forrester Wave and Agents Built Into the Developer Workflow</div></a>
+      <a href="/reports/observability-consolidation-2017-2026/" class="related-item"><div class="related-tag">Analysis</div><div class="related-name">Observability Consolidation 2017-2026</div></a>
+    </div>
+  </section>
+  <div class="print-footer">mbojko.com/reports &nbsp;&middot;&nbsp; Michał Bojko &nbsp;&middot;&nbsp; Gdańsk, Poland</div>
+</div>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox(); event.stopPropagation()">Close ✕</button>
+  <img src="/assets/reports-special-edition-new-players-map.svg" alt="Map of where the twenty challengers are built" onclick="event.stopPropagation()">
+</div>
+<div class="stripe-band"></div>
+<footer>
+  <span class="footer-left">&copy; 2026 Michał Bojko &middot; Gdańsk, Poland</span>
+  <div class="footer-links">
+    <a href="https://github.com/michalbojkogdansk" target="_blank">GitHub</a>
+    <a href="https://medium.com/@michal.bojko.gdansk" target="_blank">Medium</a>
+    <a href="https://www.linkedin.com/in/mbojkogdansk/" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+<script>
+function copyLink(){
+  navigator.clipboard.writeText('https://mbojko.com/reports/special-edition-new-players/').then(function(){
+    var s=document.getElementById('cs');
+    s.style.display='inline';
+    setTimeout(function(){s.style.display='none';},2500);
+  });
+}
+</script>
+<script src="/assets/report-cta.js" defer></script>
+<script>
+function copyCitation(){
+  navigator.clipboard.writeText("Bojko, M. (2026, December 6). Twenty Observability Challengers From Outside the US. mbojko.com. https://mbojko.com/reports/special-edition-new-players/").then(function(){
+    var s=document.getElementById('cite-cs');
+    s.style.display='inline';
+    setTimeout(function(){s.style.display='none';},2500);
+  }).catch(function(){
+    var r=document.createRange();r.selectNodeContents(document.getElementById('cite-text'));
+    var sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);
+  });
+}
+</script>
+<script>
+function openLightbox(){document.getElementById('lightbox').classList.add('open');document.body.style.overflow='hidden';}
+function closeLightbox(){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow='';}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeLightbox();}});
+</script>
+</body>
+</html>
