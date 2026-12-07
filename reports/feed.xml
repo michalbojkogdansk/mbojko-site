@@ -7,10 +7,22 @@
     <language>en-gb</language>
     <managingEditor>michal@mbojko.com (Michal Bojko)</managingEditor>
     <webMaster>michal@mbojko.com (Michal Bojko)</webMaster>
-    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
     <ttl>336</ttl>
     <atom:link href="https://mbojko.com/reports/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Splunk SecOps Comes to AWS as Vendors Ship Agents at re:Invent (November 23 - December 6, 2026)</title>
+      <link>https://mbojko.com/reports/2026-12-06/</link>
+      <guid isPermaLink="false">mbojko-reports-2026-12-06</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Bi-weekly Update</category>
+      <description><![CDATA[
+        <p>Update #13 covers the announcements around AWS re:Invent 2026, from Splunk SecOps on AWS to agent launches by New Relic, Dynatrace, Honeycomb and Dash0.</p>
+        <p><strong>Covered:</strong> Splunk SecOps on AWS beta, New Relic Autopilot A2A integration with AWS DevOps Agent and Observability for SAP Cloud Edition, Dynatrace AWS partner award, Bluebox and new CFO, Honeycomb Goal Agents and Personal Agents GA, Dash0 GPU profiling and managed agents, Datadog Gartner placements for Cloud and AI Financial Management and SIEM.</p>
+        <p><a href="https://mbojko.com/reports/2026-12-06/">Read the full update</a></p>
+      ]]></description>
+    </item>
     <item>
       <title>Twenty Observability Challengers From Outside the US (Special Edition, December 6, 2026)</title>
       <link>https://mbojko.com/reports/special-edition-new-players/</link>
