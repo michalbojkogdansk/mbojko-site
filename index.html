@@ -281,7 +281,7 @@
     }
     .rec-panel { margin-top: 2.5rem; }
     .rec-label { font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--muted2); margin-bottom: 1rem; }
-    .rec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .rec-grid { display: grid; grid-template-columns: 1fr; max-width: 560px; gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .rec-card { background: var(--bg2); text-decoration: none; color: inherit; display: block; transition: background 0.15s; }
     .rec-card:hover { background: var(--bg3); }
     .rec-thumb { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000; }
@@ -289,7 +289,6 @@
     .rec-card:hover .rec-thumb img { opacity: 1; }
     .rec-play { position: absolute; left: 0; bottom: 0; width: 36px; height: 36px; background: var(--yellow); color: #000; display: flex; align-items: center; justify-content: center; font-size: 14px; }
     .rec-body { padding: 1.25rem 1.5rem 1.5rem; }
-    @media (max-width: 680px) { .rec-grid { grid-template-columns: 1fr; } }
     .most-read { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.5rem; margin-top: 1.5rem; }
     .most-read-label { font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--muted2); }
     .most-read a { font-size: 14px; font-weight: 600; color: var(--yellow); text-decoration: none; }
@@ -544,27 +543,13 @@
     </div>
   </div>
   <div class="rec-panel">
-    <p class="rec-label">Recent recordings</p>
+    <p class="rec-label">Recent recording</p>
     <div class="rec-grid">
     <a href="https://www.youtube.com/watch?v=DYm369nMNQg" class="rec-card" target="_blank" rel="noopener">
       <div class="rec-thumb"><img src="https://i.ytimg.com/vi/DYm369nMNQg/hqdefault.jpg" alt="Thumbnail: Facts and Assumptions in Incident Management" loading="lazy" width="480" height="360"><span class="rec-play">&#9654;</span></div>
       <div class="rec-body">
         <div class="c-tag">Recorded talk · 2026</div>
         <div class="c-title">Facts and Assumptions in Incident Management</div>
-      </div>
-    </a>
-    <a href="https://www.youtube.com/watch?v=G1pRP55n90I" class="rec-card" target="_blank" rel="noopener">
-      <div class="rec-thumb"><img src="https://i.ytimg.com/vi/G1pRP55n90I/hqdefault.jpg" alt="Thumbnail: Logi w observability - Korelacje" loading="lazy" width="480" height="360"><span class="rec-play">&#9654;</span></div>
-      <div class="rec-body">
-        <div class="c-tag">MS Tech Summit · 2025</div>
-        <div class="c-title">Logi w observability - Korelacje</div>
-      </div>
-    </a>
-    <a href="https://www.youtube.com/watch?v=WEZ5m6GW1Nw" class="rec-card" target="_blank" rel="noopener">
-      <div class="rec-thumb"><img src="https://i.ytimg.com/vi/WEZ5m6GW1Nw/hqdefault.jpg" alt="Thumbnail: Data Driven Business w kontekście konteneryzacji" loading="lazy" width="480" height="360"><span class="rec-play">&#9654;</span></div>
-      <div class="rec-body">
-        <div class="c-tag">SysOps/DevOps Polska · 2024</div>
-        <div class="c-title">Data Driven Business w kontekście konteneryzacji</div>
       </div>
     </a>
     </div>
