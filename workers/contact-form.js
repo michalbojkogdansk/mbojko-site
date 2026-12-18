@@ -1,15 +1,17 @@
-// Daily cap on CTO Talks card submissions per IP. Best-effort: the counter lives in the memory of
+// Daily cap on submissions per IP, for every topic. Best-effort: the counter lives in the memory of
 // this worker instance (no KV bound), so it can reset when the instance is recycled and is not
 // shared between instances. It slows down repeated clicking, it is not a hard guarantee.
-const CTO_DAILY_LIMIT = 10;
-const ctoHits = new Map();
-function ctoOverLimit(ip) {
+// Only requests that passed Turnstile are counted.
+const DAILY_LIMIT = 10;
+const ALLOWED_HOSTNAMES = ['mbojko.com', 'www.mbojko.com'];
+const hits = new Map();
+function overLimit(ip) {
   const day = new Date().toISOString().slice(0, 10);
-  if (ctoHits.size > 2000) { for (const [k, v] of ctoHits) if (v.day !== day) ctoHits.delete(k); }
-  const e = ctoHits.get(ip);
-  if (!e || e.day !== day) { ctoHits.set(ip, { day, n: 1 }); return false; }
+  if (hits.size > 2000) { for (const [k, v] of hits) if (v.day !== day) hits.delete(k); }
+  const e = hits.get(ip);
+  if (!e || e.day !== day) { hits.set(ip, { day, n: 1 }); return false; }
   e.n++;
-  return e.n > CTO_DAILY_LIMIT;
+  return e.n > DAILY_LIMIT;
 }
 
 export default {
@@ -21,13 +23,15 @@ export default {
     try { body = await request.json(); }
     catch { return jsonError('Invalid request', 400); }
 
-    const { name, email, organisation, topic, message, turnstileToken, attachment, photoAttachment } = body;
+    const { name, email, organisation, topic, message, turnstileToken, attachment, photoAttachment } = body || {};
     if (!name || !email || !topic || !message) return jsonError('Missing required fields', 400);
     if (!turnstileToken) return jsonError('Human verification required', 400);
 
-    if (String(topic).startsWith('CTO Talks') && ctoOverLimit(request.headers.get('CF-Connecting-IP') || 'unknown')) {
-      return jsonError('Dzienny limit wysyłek został wyczerpany. Spróbuj jutro albo napisz do mnie.', 429);
-    }
+    const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+    const isCto = String(topic).startsWith('CTO Talks');
+
+    // Attachments are only part of the CTO Talks card flow.
+    if (!isCto && (attachment != null || photoAttachment != null)) return jsonError('Attachments are not accepted for this topic', 400);
 
     // Optional PNG attachment (used by the CTO Talks card page). Strictly validated:
     // PNG only, size-capped, base64 only.
@@ -58,16 +62,25 @@ export default {
     const tsRes = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ secret: env.TURNSTILE_SECRET_KEY, response: turnstileToken, remoteip: request.headers.get('CF-Connecting-IP') })
+      body: JSON.stringify({ secret: env.TURNSTILE_SECRET_KEY, response: turnstileToken, remoteip: ip })
     });
     const tsData = await tsRes.json();
-    if (!tsData.success) return jsonError('Human verification failed: ' + JSON.stringify(tsData['error-codes']), 403);
+    if (!tsData.success || !ALLOWED_HOSTNAMES.includes(tsData.hostname)) {
+      console.error('Turnstile rejected', tsData['error-codes'], tsData.hostname);
+      return jsonError('Human verification failed', 403);
+    }
+
+    if (overLimit(ip)) {
+      return jsonError(isCto
+        ? 'Dzienny limit wysyłek został wyczerpany. Spróbuj jutro albo napisz do mnie.'
+        : 'Daily limit reached. Please try again tomorrow or email me directly.', 429);
+    }
 
     const emailPayload = {
       sender: { name: 'mbojko.com contact form', email: 'michal@mbojko.com' },
       to: [{ email: 'michal@mbojko.com', name: 'Michal Bojko' }],
       replyTo: { email, name },
-      subject: '[mbojko.com] ' + topic + ' - ' + name,
+      subject: ('[mbojko.com] ' + topic + ' - ' + name).replace(/[\r\n]+/g, ' ').slice(0, 200),
       ...(attachments ? { attachment: attachments } : {}),
       htmlContent: '<h2>New contact form submission</h2><p><b>Name:</b> ' + esc(name) + '</p><p><b>Email:</b> ' + esc(email) + '</p><p><b>Organisation:</b> ' + esc(organisation||'-') + '</p><p><b>Topic:</b> ' + esc(topic) + '</p><p><b>Message:</b><br>' + esc(message).replace(/\n/g,'<br>') + '</p>'
     };
@@ -78,13 +91,13 @@ export default {
       body: JSON.stringify(emailPayload)
     });
 
-    const emailStatus = emailRes.status;
-    const emailBody = await emailRes.text();
-
-    if (!emailRes.ok) return jsonError('Brevo error ' + emailStatus + ': ' + emailBody, 500);
+    if (!emailRes.ok) {
+      console.error('Brevo error', emailRes.status, await emailRes.text());
+      return jsonError('Failed to send. Please try again later or email me directly.', 502);
+    }
     return new Response(JSON.stringify({ ok: true, attached: cardAttached, photoAttached }), { status: 200, headers: { 'Content-Type': 'application/json', ...cors() } });
   }
 };
-function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
 function cors() { return { 'Access-Control-Allow-Origin': 'https://mbojko.com', 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type' }; }
 function jsonError(msg, status) { return new Response(JSON.stringify({ error: msg }), { status, headers: { 'Content-Type': 'application/json', ...cors() } }); }
